@@ -1,0 +1,45 @@
+WITH
+-- Misura calcolata: Somma totale del danno per anno
+MEMBER [Measures].[Total Annual Damage] AS
+    SUM(
+        [Geography].[Beat of Occurrence].[Beat of Occurrence].MEMBERS,
+        [Measures].[DAMAGE]
+    )
+
+-- Misura calcolata: Numero di beat con incidenti per anno
+MEMBER [Measures].[Number of Beats] AS
+    COUNT(
+        NONEMPTY(
+            [Geography].[Beat of Occurrence].[Beat of Occurrence].MEMBERS,
+            [Measures].[DAMAGE]
+        )
+    )
+
+-- Misura calcolata: Media annuale del danno per beat
+MEMBER [Measures].[Average Damage Per Beat] AS
+    IIF(
+        [Measures].[Number of Beats] > 0,
+        [Measures].[Total Annual Damage] / [Measures].[Number of Beats],
+        NULL
+    )
+
+-- Misura calcolata: Verifica se il danno supera la media annuale
+MEMBER [Measures].[Above Average Damage] AS
+    IIF(
+        [Measures].[DAMAGE] > [Measures].[Average Damage Per Beat],
+        1,
+        NULL
+    )
+
+SELECT 
+    NON EMPTY 
+    FILTER(
+        ([Date].[Crash Year].[Crash Year].MEMBERS * 
+         [Geography].[Beat of Occurrence].[Beat of Occurrence].MEMBERS),
+        [Measures].[Above Average Damage] = 1
+    ) ON ROWS,
+    {
+        [Measures].[DAMAGE],
+        [Measures].[Average Damage Per Beat]
+    } ON COLUMNS
+FROM [Cubo_28]

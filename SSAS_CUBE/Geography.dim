@@ -1,0 +1,320 @@
+﻿<Dimension xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="27487538-8273-4c53-b145-8b2406b44fd6" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Geography</ID>
+  <Name>Geography</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+      <Value>
+        <dds xmlns="">
+          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="3" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-1744" scrolltop="-3846" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="100" x="8132" y="11342" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="0" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+            <font>
+              <ddsxmlobjectstreamwrapper binary="01000000900180380100065461686f6d61" />
+            </font>
+            <mouseicon>
+              <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+            </mouseicon>
+          </diagram>
+          <layoutmanager>
+            <ddsxmlobj />
+          </layoutmanager>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Geography" left="73" top="-88" logicalid="2" controlid="1" masterid="0" hint1="0" hint2="0" width="4604" height="3651" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000fc110000430e0000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="Group_ID_28_Geography" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+        </dds>
+      </Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>-1744</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>-3846</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>73</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>-88</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>100</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ARDiagramLayout</Name>
+      <Value>
+        <DiagramLayout ZoomPercent="100" ViewPortX="0" ViewPortY="0" xmlns="">
+          <Shapes NodeWidth="221">
+            <Shape Id="GEOGRAPHY ID" Expanded="false">
+              <Attributes>
+                <Attribute Id="GEOGRAPHY ID" />
+              </Attributes>
+              <Position x="20" y="20" />
+            </Shape>
+            <Shape Id="LOCATION" Expanded="false">
+              <Attributes>
+                <Attribute Id="LOCATION" />
+              </Attributes>
+              <Position x="301" y="20" />
+            </Shape>
+            <Shape Id="LONGITUDE" Expanded="false">
+              <Attributes>
+                <Attribute Id="LONGITUDE" />
+              </Attributes>
+              <Position x="301" y="71" />
+            </Shape>
+            <Shape Id="LATITUDE" Expanded="false">
+              <Attributes>
+                <Attribute Id="LATITUDE" />
+              </Attributes>
+              <Position x="301" y="122" />
+            </Shape>
+            <Shape Id="BEAT OF OCCURRENCE" Expanded="false">
+              <Attributes>
+                <Attribute Id="BEAT OF OCCURRENCE" />
+              </Attributes>
+              <Position x="301" y="173" />
+            </Shape>
+            <Shape Id="STREET DIRECTION" Expanded="false">
+              <Attributes>
+                <Attribute Id="STREET DIRECTION" />
+              </Attributes>
+              <Position x="301" y="224" />
+            </Shape>
+            <Shape Id="STREET NO" Expanded="false">
+              <Attributes>
+                <Attribute Id="STREET NO" />
+              </Attributes>
+              <Position x="301" y="275" />
+            </Shape>
+            <Shape Id="STREET NAME" Expanded="false">
+              <Attributes>
+                <Attribute Id="STREET NAME" />
+              </Attributes>
+              <Position x="301" y="326" />
+            </Shape>
+          </Shapes>
+        </DiagramLayout>
+      </Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Source xsi:type="DataSourceViewBinding" dwd:design-time-name="77d3b4a4-8ebc-41ea-9b53-928b2b0f2434">
+    <DataSourceViewID>Group ID 28 DB</DataSourceViewID>
+  </Source>
+  <UnknownMember>Visible</UnknownMember>
+  <ErrorConfiguration dwd:design-time-name="d7af15ba-b635-47fb-b0f9-889564624416">
+    <KeyNotFound>ReportAndStop</KeyNotFound>
+    <KeyDuplicate>ReportAndStop</KeyDuplicate>
+    <NullKeyNotAllowed>ReportAndStop</NullKeyNotAllowed>
+  </ErrorConfiguration>
+  <CurrentStorageMode>Molap</CurrentStorageMode>
+  <Attributes>
+    <Attribute dwd:design-time-name="c23a34d5-b433-4f60-bde9-bf9aa1cafa48">
+      <ID>GEOGRAPHY ID</ID>
+      <Name>GEOGRAPHY ID</Name>
+      <Usage>Key</Usage>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="63bc4b75-7aff-4285-ac1d-1f6c5e37f3f7">
+          <DataType>Integer</DataType>
+          <NullProcessing>UnknownMember</NullProcessing>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="2c13f601-ec40-41ba-928b-a95d0b114550">
+            <TableID>Group_ID_28_Geography</TableID>
+            <ColumnID>GEOGRAPHY_ID</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <AttributeRelationships>
+        <AttributeRelationship dwd:design-time-name="494c11f7-383b-42ed-a7a4-6ed6b96cda69">
+          <AttributeID>STREET NAME</AttributeID>
+          <Name>STREET NAME</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="a6d953a8-ea4f-4457-9ce0-1c24e0c58bb6">
+          <AttributeID>STREET NO</AttributeID>
+          <Name>STREET NO</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="43ceed97-ed00-4b4b-aa76-58c1b2488c2c">
+          <AttributeID>STREET DIRECTION</AttributeID>
+          <Name>STREET DIRECTION</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="940ad9bd-ca27-4b18-aace-7f2af7c69bce">
+          <AttributeID>BEAT OF OCCURRENCE</AttributeID>
+          <Name>BEAT OF OCCURRENCE</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="eafa4fd3-2a46-4ff6-8ea6-d534acf8abe5">
+          <AttributeID>LATITUDE</AttributeID>
+          <Name>LATITUDE</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="068e6825-158b-402e-a2ce-ffcd9d502bd8">
+          <AttributeID>LONGITUDE</AttributeID>
+          <Name>LONGITUDE</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="9fbe3c16-d32b-44b7-9561-f2dc160176cf">
+          <AttributeID>LOCATION</AttributeID>
+          <Name>LOCATION</Name>
+        </AttributeRelationship>
+      </AttributeRelationships>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="835ef066-870c-4a22-90f3-65933943411c">
+      <ID>STREET NAME</ID>
+      <Name>STREET NAME</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="53f264b4-6785-4a08-8e5e-9f9a2c65e737">
+          <DataType>WChar</DataType>
+          <DataSize>100</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="4cfa3e9a-0c09-4898-b05b-0aea27dd5753">
+            <TableID>Group_ID_28_Geography</TableID>
+            <ColumnID>STREET_NAME</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="db9e4663-c426-4341-88f3-74c2014c8f96">
+      <ID>STREET NO</ID>
+      <Name>STREET NO</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="ecdd5ec5-3634-4f40-a2b6-df21489efd96">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="4b7fa68b-459e-4fc8-855f-253761914521">
+            <TableID>Group_ID_28_Geography</TableID>
+            <ColumnID>STREET_NO</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="36df0e77-b5c1-4226-a5ff-48eeb1a1ddfe">
+      <ID>STREET DIRECTION</ID>
+      <Name>STREET DIRECTION</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="53468e91-e7eb-4ebb-ae2d-429d755933ed">
+          <DataType>WChar</DataType>
+          <DataSize>50</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="b3bf63a5-5b3d-4bf1-8f0b-ad00ecf6ac61">
+            <TableID>Group_ID_28_Geography</TableID>
+            <ColumnID>STREET_DIRECTION</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="df7c2f3e-13b0-46f1-ae62-d6b3c1e3d4bb">
+      <ID>BEAT OF OCCURRENCE</ID>
+      <Name>BEAT OF OCCURRENCE</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="5399219f-76f5-456a-a011-305c223a3772">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="98fdffb0-b995-404b-80bf-02b2b7738765">
+            <TableID>Group_ID_28_Geography</TableID>
+            <ColumnID>BEAT_OF_OCCURRENCE</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="ce8a30fe-f13a-444d-9e80-fe7245460be9">
+      <ID>LATITUDE</ID>
+      <Name>LATITUDE</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="28e8a877-8219-4a03-a98e-7696c0fdf9cf">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="0e02bf00-8304-4401-9717-e3f2798b5a34">
+            <TableID>Group_ID_28_Geography</TableID>
+            <ColumnID>LATITUDE</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="8784e630-1b76-41f3-a9ae-160863b9ea00">
+      <ID>LONGITUDE</ID>
+      <Name>LONGITUDE</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="6290a594-096d-4cf3-9a61-4ab8b7a64cd7">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="bde6c75d-5b4e-4162-a0f2-3a933566925b">
+            <TableID>Group_ID_28_Geography</TableID>
+            <ColumnID>LONGITUDE</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="652de571-9176-486a-aefe-85c0e2ffdc18">
+      <ID>LOCATION</ID>
+      <Name>LOCATION</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="823835f9-09a7-482f-a56e-2e9d770f4c73">
+          <DataType>WChar</DataType>
+          <DataSize>100</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="92daf61e-92bc-49ab-b351-826b7b2ba439">
+            <TableID>Group_ID_28_Geography</TableID>
+            <ColumnID>LOCATION</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+  </Attributes>
+  <Hierarchies>
+    <Hierarchy dwd:design-time-name="45f47fa0-3ab7-4f5a-a0a9-e0c4d942486e">
+      <ID>Gerarchia</ID>
+      <Name>Gerarchia</Name>
+      <Levels>
+        <Level dwd:design-time-name="44a20973-d5d2-4005-8166-e5f337faeeaa">
+          <ID>STREET NO</ID>
+          <Name>STREET NO</Name>
+          <SourceAttributeID>STREET NO</SourceAttributeID>
+        </Level>
+        <Level dwd:design-time-name="a2073b21-b7b6-4715-b7b7-2614d0e13234">
+          <ID>STREET NAME</ID>
+          <Name>STREET NAME</Name>
+          <SourceAttributeID>STREET NAME</SourceAttributeID>
+        </Level>
+        <Level dwd:design-time-name="a7b34c13-f827-4865-befc-73e7fe6caad4">
+          <ID>BEAT OF OCCURRENCE</ID>
+          <Name>BEAT OF OCCURRENCE</Name>
+          <SourceAttributeID>BEAT OF OCCURRENCE</SourceAttributeID>
+        </Level>
+      </Levels>
+    </Hierarchy>
+  </Hierarchies>
+  <ddl300:ProcessingState>Unprocessed</ddl300:ProcessingState>
+</Dimension>

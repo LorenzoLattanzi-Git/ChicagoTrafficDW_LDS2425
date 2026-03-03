@@ -1,0 +1,364 @@
+﻿<Dimension xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="25f5c782-bb4a-4d95-b9ef-f6b2d9abaaec" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Person</ID>
+  <Name>Person</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+      <Value>
+        <dds xmlns="">
+          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="3" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-1197" scrolltop="-1698" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="100" x="8132" y="11342" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="0" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+            <font>
+              <ddsxmlobjectstreamwrapper binary="01000000900180380100065461686f6d61" />
+            </font>
+            <mouseicon>
+              <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+            </mouseicon>
+          </diagram>
+          <layoutmanager>
+            <ddsxmlobj />
+          </layoutmanager>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Person" left="20" top="0" logicalid="2" controlid="1" masterid="0" hint1="0" hint2="0" width="4586" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000ea11000088130000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="Group_ID_28_Person" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+        </dds>
+      </Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>-1197</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>-1698</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>20</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>100</Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Source xsi:type="DataSourceViewBinding" dwd:design-time-name="c84d70bf-da26-4095-a129-e6f3c051dc61">
+    <DataSourceViewID>Group ID 28 DB</DataSourceViewID>
+  </Source>
+  <UnknownMember>Visible</UnknownMember>
+  <ErrorConfiguration dwd:design-time-name="7d4e0a57-d7c9-4e29-87b9-b0521b413862">
+    <KeyNotFound>ReportAndStop</KeyNotFound>
+    <KeyDuplicate>ReportAndStop</KeyDuplicate>
+    <NullKeyNotAllowed>ReportAndStop</NullKeyNotAllowed>
+  </ErrorConfiguration>
+  <CurrentStorageMode>Molap</CurrentStorageMode>
+  <Attributes>
+    <Attribute dwd:design-time-name="bcb922f6-e8bb-45de-9f01-a5b1c3888068">
+      <ID>PERSON ID</ID>
+      <Name>PERSON ID</Name>
+      <Usage>Key</Usage>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="6a8c3b4b-2687-4b4d-b8ce-e20fff146e91">
+          <DataType>WChar</DataType>
+          <DataSize>50</DataSize>
+          <NullProcessing>UnknownMember</NullProcessing>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="64e36c23-7f99-4b2a-a72f-2b06e0733e70">
+            <TableID>Group_ID_28_Person</TableID>
+            <ColumnID>PERSON_ID</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <AttributeRelationships>
+        <AttributeRelationship dwd:design-time-name="f916c446-aaa7-4ed9-ae65-441976f236ec">
+          <AttributeID>CITY</AttributeID>
+          <Name>CITY</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="d5858dbe-cc36-4d9d-91b6-f68ccc1b6235">
+          <AttributeID>STATE</AttributeID>
+          <Name>STATE</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="b17c0546-c489-4815-8e9a-3ec255efece8">
+          <AttributeID>AGE</AttributeID>
+          <Name>AGE</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="c979e812-8104-42ce-9bf9-5e61eb2d6b99">
+          <AttributeID>SEX</AttributeID>
+          <Name>SEX</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="eaca2d74-d074-42f8-92cd-1cf0542636b7">
+          <AttributeID>PERSON TYPE</AttributeID>
+          <Name>PERSON TYPE</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="1a061218-0a86-4b36-a31d-937ef00b929b">
+          <AttributeID>INJURY CLASSIFICATION</AttributeID>
+          <Name>INJURY CLASSIFICATION</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="ba907695-abf4-4717-95c0-e4f48c5d7730">
+          <AttributeID>PHYSICAL CONDITION</AttributeID>
+          <Name>PHYSICAL CONDITION</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="94c00473-9280-4370-9b5d-b8c6294e1543">
+          <AttributeID>BAC RESULT</AttributeID>
+          <Name>BAC RESULT</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="516ec8d1-9a73-481e-9ea2-b809c445a0ef">
+          <AttributeID>SAFETY EQUIPMENT</AttributeID>
+          <Name>SAFETY EQUIPMENT</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="df626a4f-53d8-47bf-b27d-9e493ddac78b">
+          <AttributeID>EJECTION</AttributeID>
+          <Name>EJECTION</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="cf09650b-462f-4599-b9d2-eb9a4251bdca">
+          <AttributeID>AIRBAG DEPLOYED</AttributeID>
+          <Name>AIRBAG DEPLOYED</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="aad653d1-db7f-4de8-a070-76d296be3f4e">
+          <AttributeID>DRIVER ACTION</AttributeID>
+          <Name>DRIVER ACTION</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="86ece8e0-ff80-47fc-97af-3ed4943d3609">
+          <AttributeID>DRIVER VISION</AttributeID>
+          <Name>DRIVER VISION</Name>
+        </AttributeRelationship>
+      </AttributeRelationships>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="09737dee-cd5d-4de2-a15e-8c9a8956b426">
+      <ID>CITY</ID>
+      <Name>CITY</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="e3544ed2-fe9f-418f-9276-f60680b029f9">
+          <DataType>WChar</DataType>
+          <DataSize>50</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="f4e81ff8-5721-4991-88b3-9d75521deceb">
+            <TableID>Group_ID_28_Person</TableID>
+            <ColumnID>CITY</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="6dc24907-59ab-49ba-b673-b93eea61789a">
+      <ID>STATE</ID>
+      <Name>STATE</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="729f95ed-58f6-47fb-84d1-7e3edab430c0">
+          <DataType>WChar</DataType>
+          <DataSize>50</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="63142e4f-dbb8-4760-8acc-56203bd7fd7c">
+            <TableID>Group_ID_28_Person</TableID>
+            <ColumnID>STATE</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="43736f6f-8f77-4723-a326-486a838ebe6e">
+      <ID>AGE</ID>
+      <Name>AGE</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="c4ceebd5-e306-4f69-a36a-f3c5a90b735d">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="ecf6c9cd-590f-4593-aff4-2a87f535816d">
+            <TableID>Group_ID_28_Person</TableID>
+            <ColumnID>AGE</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="c8340e00-3e0c-449e-b562-d56cb5e993f0">
+      <ID>SEX</ID>
+      <Name>SEX</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="37fb1a94-ccb5-459b-9dd2-6c954a6e02f7">
+          <DataType>WChar</DataType>
+          <DataSize>50</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="25a38a8f-9bd8-4a5d-bb7c-91df48d3e6e5">
+            <TableID>Group_ID_28_Person</TableID>
+            <ColumnID>SEX</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="9459e2cd-17a8-478b-8785-ac5aa9870796">
+      <ID>PERSON TYPE</ID>
+      <Name>PERSON TYPE</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="fa05f456-1ea9-485d-8cba-385759b918c6">
+          <DataType>WChar</DataType>
+          <DataSize>50</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="300db860-1fef-4351-8ab5-862d3df89b72">
+            <TableID>Group_ID_28_Person</TableID>
+            <ColumnID>PERSON_TYPE</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="c30ebd3b-8d9e-4297-b9b8-7d9377634c66">
+      <ID>INJURY CLASSIFICATION</ID>
+      <Name>INJURY CLASSIFICATION</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="8d39c14c-dee2-44b4-94c7-ca40bf8f8cce">
+          <DataType>WChar</DataType>
+          <DataSize>50</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="f06a37a4-2171-4ee8-8da8-97f82e2924a7">
+            <TableID>Group_ID_28_Person</TableID>
+            <ColumnID>INJURY_CLASSIFICATION</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="073080d9-9ec5-43e6-a594-acbb0c608dc9">
+      <ID>PHYSICAL CONDITION</ID>
+      <Name>PHYSICAL CONDITION</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="0f70f8f1-8aa5-4e7d-bb25-2d2a3a407cc5">
+          <DataType>WChar</DataType>
+          <DataSize>50</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="e8da686a-31ea-47d9-9414-547927006fe6">
+            <TableID>Group_ID_28_Person</TableID>
+            <ColumnID>PHYSICAL_CONDITION</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="98e5fb00-dcf5-4fe0-b543-35bc4d29ec07">
+      <ID>BAC RESULT</ID>
+      <Name>BAC RESULT</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="37331968-631e-4ad2-be56-f07b049e20f8">
+          <DataType>WChar</DataType>
+          <DataSize>50</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="048f336b-9b56-4bed-8bb5-49b3ef83447a">
+            <TableID>Group_ID_28_Person</TableID>
+            <ColumnID>BAC_RESULT</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="da26d891-322c-4fe0-beb0-2888d071b108">
+      <ID>SAFETY EQUIPMENT</ID>
+      <Name>SAFETY EQUIPMENT</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="469d2983-080c-4721-b086-fd6d0bc9d181">
+          <DataType>WChar</DataType>
+          <DataSize>50</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="fb42d954-7409-4f2d-a26e-3f67341cce28">
+            <TableID>Group_ID_28_Person</TableID>
+            <ColumnID>SAFETY_EQUIPMENT</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="4b08657f-3eee-48f2-aa61-86af61c6fbd1">
+      <ID>EJECTION</ID>
+      <Name>EJECTION</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="78f4c530-6820-4a5f-9b78-f8baeecdb19e">
+          <DataType>WChar</DataType>
+          <DataSize>50</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="f4087b74-e0a6-46c9-bcae-71ca50683531">
+            <TableID>Group_ID_28_Person</TableID>
+            <ColumnID>EJECTION</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="310cacb2-c4da-4885-9ad5-d22fa97cd00e">
+      <ID>AIRBAG DEPLOYED</ID>
+      <Name>AIRBAG DEPLOYED</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="72b0e547-13a0-4074-a4f2-7a393d04dd0e">
+          <DataType>WChar</DataType>
+          <DataSize>50</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="6b8b1655-b89c-4ee2-941a-f055f01fe500">
+            <TableID>Group_ID_28_Person</TableID>
+            <ColumnID>AIRBAG_DEPLOYED</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="a8b82e63-ad94-401b-ac7a-cf69c6620bf3">
+      <ID>DRIVER ACTION</ID>
+      <Name>DRIVER ACTION</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="8c8b0c9f-5caf-4ba2-a64f-105c6357cfff">
+          <DataType>WChar</DataType>
+          <DataSize>50</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="0d744b7e-f910-4ce7-94d8-ed731c01251e">
+            <TableID>Group_ID_28_Person</TableID>
+            <ColumnID>DRIVER_ACTION</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="336bd086-674c-41c6-900d-4044c6f2937e">
+      <ID>DRIVER VISION</ID>
+      <Name>DRIVER VISION</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="d3693b44-0b8b-482d-a7d0-4d3176dc3b0a">
+          <DataType>WChar</DataType>
+          <DataSize>50</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="5aa217ae-b43d-4274-b608-8acfd0f0f815">
+            <TableID>Group_ID_28_Person</TableID>
+            <ColumnID>DRIVER_VISION</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+  </Attributes>
+  <ddl300:ProcessingState>Unprocessed</ddl300:ProcessingState>
+</Dimension>

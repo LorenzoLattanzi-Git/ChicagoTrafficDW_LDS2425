@@ -1,0 +1,17 @@
+WITH 
+    MEMBER [Measures].[Previous Year DAMAGE] AS
+        ([Measures].[DAMAGE], [Date].[Crash Year].CurrentMember.PrevMember)
+    MEMBER [Measures].[Damage Growth %] AS
+        IIF(
+            IsEmpty([Measures].[Previous Year DAMAGE]), 
+            NULL, 
+            ([Measures].[DAMAGE] - [Measures].[Previous Year DAMAGE]) 
+            / [Measures].[Previous Year DAMAGE] 
+        ), 
+        FORMAT_STRING = "Percent"
+SELECT 
+    {[Geography].[Location].Members} ON ROWS,
+    {[Date].[Crash Year].Members} ON COLUMNS
+FROM [Cubo_28]
+WHERE ([Measures].[Damage Growth %])
+

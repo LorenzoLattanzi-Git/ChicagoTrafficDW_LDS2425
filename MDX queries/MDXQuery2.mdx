@@ -1,0 +1,25 @@
+WITH -- Danno per persona per incidente
+MEMBER [Measures].[DamagePerPerson] AS     IIF(
+        [Measures].[PERSONID_COUNT] > 0, [Measures].[DAMAGE] / [Measures].[PERSONID_COUNT], NULL    )
+-- Somma del danno totale per anno
+MEMBER [Measures].[TotalYearlyDamagePerPerson] AS     SUM(
+        DESCENDANTS([Date].[CRASH YEAR].CURRENTMEMBER, 
+            [Date].[CRASH DATE]),
+        [Measures].[DamagePerPerson] )
+-- Danno medio annuale per persona
+MEMBER [Measures].[AvgYearlyDamagePerPerson] AS     IIF(
+        [Measures].[RDNO_COUNT] > 0, 
+        [Measures].[TotalYearlyDamagePerPerson] / [Measures].[PERSONID_COUNT], NUll
+    )
+-- Danno medio annuale per incidente
+MEMBER [Measures].[AvgYearlyDamagePerCrash] AS     IIF(
+        [Measures].[RDNO_COUNT] > 0, 
+        [Measures].[TotalYearlyDamagePerPerson] / [Measures].[RDNO_COUNT], NUll
+    )
+ 
+SELECT     {[Measures].[AvgYearlyDamagePerPerson],
+		[Measures].[AvgYearlyDamagePerCrash],
+		[Measures].[PERSONID_COUNT],
+      [Measures].[RDNO_COUNT], [Measures].[TotalYearlyDamagePerPerson]} ON COLUMNS,
+    [Date].[CRASH YEAR].[CRASH YEAR].MEMBERS ON ROWS 
+FROM [Cubo_28]

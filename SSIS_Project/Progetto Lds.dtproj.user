@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DataTransformationsUserConfiguration xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Configurations>
+    <Configuration>
+      <Name>Development</Name>
+      <Options>
+        <AssessmentRuleSuppressionSetting />
+        <UseWinAuth>false</UseWinAuth>
+        <WinAuthUserName />
+        <WinAuthDomain />
+        <UserIDs>
+          <ConfigurationSetting>
+            <Id>{7CB765B8-CC4F-4EA7-8A65-4139680FFE3B}</Id>
+            <Name>{7CB765B8-CC4F-4EA7-8A65-4139680FFE3B}</Name>
+            <Value xsi:type="xsd:string">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAEkc/QCdPbkm6w8Jq2Z4jagAAAABOAAAAewA3AEMAQgA3ADYANQBCADgALQBDAEMANABGAC0ANABFAEEANwAtADgAQQA2ADUALQA0ADEAMwA5ADYAOAAwAEYARgBFADMAQgB9AAAAEGYAAAABAAAgAAAAvZ9YsgdZf2rqz4K8pX1L7UZ3QLKyR1/GzMFOl4steG8AAAAADoAAAAACAAAgAAAAiR4IANJf95Jo3EvKwhZFLKE2lVM8gGRG8IXykGOndb8gAAAA1uS5vbfNBBz9ohAfjeXiW+KX95jM6AQ4ly8dTdsRdzhAAAAAeSTBC+Wu1pzYkKZc79boUk9C34fe+BK2rAgyfpc3woQg/9pAewfVQZEiIgJTGfUKpRI2RmmiwyB5cADzYF1WSg==</Value>
+          </ConfigurationSetting>
+        </UserIDs>
+        <UserPasswords>
+          <ConfigurationSetting>
+            <Id>{7CB765B8-CC4F-4EA7-8A65-4139680FFE3B}</Id>
+            <Name>{7CB765B8-CC4F-4EA7-8A65-4139680FFE3B}</Name>
+            <Value xsi:type="xsd:string">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAEkc/QCdPbkm6w8Jq2Z4jagAAAABOAAAAewA3AEMAQgA3ADYANQBCADgALQBDAEMANABGAC0ANABFAEEANwAtADgAQQA2ADUALQA0ADEAMwA5ADYAOAAwAEYARgBFADMAQgB9AAAAEGYAAAABAAAgAAAAQueUtdFTRJzuHqAkkWUP9z8nHjvSUS0GF8EnBneJrI4AAAAADoAAAAACAAAgAAAApRnJQHpPUwkL1N+yxprYCnHyi/HDMQ1HYHjAFPr1Il4gAAAAGRuxobYv5RCgtb8YNjHuOTKQk3N7+/uX28DcfF0PUshAAAAAwxTiqaxXQ5pZWXo5gK3QyRRunMC5lEXTEfqinsp+r9S9BbG7M6uQrH1S8V0zV6K+0lmGtblZ010c44N1PAsr3A==</Value>
+          </ConfigurationSetting>
+        </UserPasswords>
+        <OfflineMode>false</OfflineMode>
+        <ProgressReporting>true</ProgressReporting>
+        <ParameterConfigurationSensitiveValues>
+          <ConfigurationSetting>
+            <Id>LastModifiedTime</Id>
+            <Name>LastModifiedTime</Name>
+            <Value xsi:type="xsd:dateTime">2024-11-28T11:02:12.1466351Z</Value>
+          </ConfigurationSetting>
+        </ParameterConfigurationSensitiveValues>
+      </Options>
+    </Configuration>
+  </Configurations>
+</DataTransformationsUserConfiguration>

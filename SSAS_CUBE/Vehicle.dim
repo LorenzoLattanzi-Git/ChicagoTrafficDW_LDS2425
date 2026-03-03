@@ -1,0 +1,471 @@
+﻿<Dimension xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="65b1b66b-7bd0-40df-8bae-1553cf8909f4" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Vehicle</ID>
+  <Name>Vehicle</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+      <Value>
+        <dds xmlns="">
+          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="3" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-1268" scrolltop="-1698" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="100" x="8132" y="11342" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="0" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+            <font>
+              <ddsxmlobjectstreamwrapper binary="01000000900180380100065461686f6d61" />
+            </font>
+            <mouseicon>
+              <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+            </mouseicon>
+          </diagram>
+          <layoutmanager>
+            <ddsxmlobj />
+          </layoutmanager>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Vehicle" left="20" top="0" logicalid="2" controlid="1" masterid="0" hint1="0" hint2="0" width="4445" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e00005d11000088130000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="Group_ID_28_Vehicle" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+        </dds>
+      </Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>-1268</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>-1698</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>20</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>100</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ARDiagramLayout</Name>
+      <Value>
+        <DiagramLayout ZoomPercent="100" ViewPortX="0" ViewPortY="0" xmlns="">
+          <Shapes NodeWidth="225">
+            <Shape Id="VEHICLE ID" Expanded="false">
+              <Attributes>
+                <Attribute Id="VEHICLE ID" />
+              </Attributes>
+              <Position x="20" y="20" />
+            </Shape>
+            <Shape Id="OCCUPANT COUNT" Expanded="false">
+              <Attributes>
+                <Attribute Id="OCCUPANT COUNT" />
+              </Attributes>
+              <Position x="306" y="20" />
+            </Shape>
+            <Shape Id="FIRST CONTACT POINT" Expanded="false">
+              <Attributes>
+                <Attribute Id="FIRST CONTACT POINT" />
+              </Attributes>
+              <Position x="306" y="71" />
+            </Shape>
+            <Shape Id="MANEUVER" Expanded="false">
+              <Attributes>
+                <Attribute Id="MANEUVER" />
+              </Attributes>
+              <Position x="306" y="122" />
+            </Shape>
+            <Shape Id="TRAVEL DIRECTION" Expanded="false">
+              <Attributes>
+                <Attribute Id="TRAVEL DIRECTION" />
+              </Attributes>
+              <Position x="306" y="173" />
+            </Shape>
+            <Shape Id="VEHICLE USE" Expanded="false">
+              <Attributes>
+                <Attribute Id="VEHICLE USE" />
+              </Attributes>
+              <Position x="306" y="224" />
+            </Shape>
+            <Shape Id="VEHICLE DEFECT" Expanded="false">
+              <Attributes>
+                <Attribute Id="VEHICLE DEFECT" />
+              </Attributes>
+              <Position x="306" y="275" />
+            </Shape>
+            <Shape Id="VEHICLE TYPE" Expanded="false">
+              <Attributes>
+                <Attribute Id="VEHICLE TYPE" />
+              </Attributes>
+              <Position x="306" y="326" />
+            </Shape>
+            <Shape Id="VEHICLE YEAR" Expanded="false">
+              <Attributes>
+                <Attribute Id="VEHICLE YEAR" />
+              </Attributes>
+              <Position x="306" y="377" />
+            </Shape>
+            <Shape Id="LIC STATE PLATE" Expanded="false">
+              <Attributes>
+                <Attribute Id="LIC STATE PLATE" />
+              </Attributes>
+              <Position x="306" y="428" />
+            </Shape>
+            <Shape Id="MODEL" Expanded="false">
+              <Attributes>
+                <Attribute Id="MODEL" />
+              </Attributes>
+              <Position x="306" y="479" />
+            </Shape>
+            <Shape Id="MAKE" Expanded="false">
+              <Attributes>
+                <Attribute Id="MAKE" />
+              </Attributes>
+              <Position x="306" y="530" />
+            </Shape>
+            <Shape Id="UNIT NO" Expanded="false">
+              <Attributes>
+                <Attribute Id="UNIT NO" />
+              </Attributes>
+              <Position x="306" y="581" />
+            </Shape>
+            <Shape Id="CRASH UNIT ID" Expanded="false">
+              <Attributes>
+                <Attribute Id="CRASH UNIT ID" />
+              </Attributes>
+              <Position x="306" y="632" />
+            </Shape>
+          </Shapes>
+        </DiagramLayout>
+      </Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Source xsi:type="DataSourceViewBinding" dwd:design-time-name="a3f6d1c6-5539-4a21-ac36-f2cc43b190b7">
+    <DataSourceViewID>Group ID 28 DB</DataSourceViewID>
+  </Source>
+  <UnknownMember>Visible</UnknownMember>
+  <ErrorConfiguration dwd:design-time-name="03a4a740-61b1-4b7e-a0be-159c91926cd8">
+    <KeyNotFound>ReportAndStop</KeyNotFound>
+    <KeyDuplicate>ReportAndStop</KeyDuplicate>
+    <NullKeyNotAllowed>ReportAndStop</NullKeyNotAllowed>
+  </ErrorConfiguration>
+  <CurrentStorageMode>Molap</CurrentStorageMode>
+  <Attributes>
+    <Attribute dwd:design-time-name="bdf1569a-84e8-4b5c-8b2c-0939be90b291">
+      <ID>VEHICLE ID</ID>
+      <Name>VEHICLE ID</Name>
+      <Usage>Key</Usage>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="d8654d45-73b4-4e35-9a97-092b46ee5461">
+          <DataType>Integer</DataType>
+          <NullProcessing>UnknownMember</NullProcessing>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="22605560-f0fc-4e35-9aea-2721a6291641">
+            <TableID>Group_ID_28_Vehicle</TableID>
+            <ColumnID>VEHICLE_ID</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <AttributeRelationships>
+        <AttributeRelationship dwd:design-time-name="3a008938-d499-4001-811d-9ef8cdf6bf4d">
+          <AttributeID>CRASH UNIT ID</AttributeID>
+          <Name>CRASH UNIT ID</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="91180736-fea9-43d3-8810-bfa88288ef23">
+          <AttributeID>UNIT NO</AttributeID>
+          <Name>UNIT NO</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="5059f80f-4d12-4c5c-9e71-8667609228b6">
+          <AttributeID>MAKE</AttributeID>
+          <Name>MAKE</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="662cf26c-9673-49ec-b078-473913fcb594">
+          <AttributeID>MODEL</AttributeID>
+          <Name>MODEL</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="5c4cddcc-13f3-4c01-b246-bf2509308a04">
+          <AttributeID>LIC STATE PLATE</AttributeID>
+          <Name>LIC STATE PLATE</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="e0219a55-dfa7-43e5-b760-ea0872b4d839">
+          <AttributeID>VEHICLE YEAR</AttributeID>
+          <Name>VEHICLE YEAR</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="f7aafd5c-0375-41d8-bff1-3665a343911d">
+          <AttributeID>VEHICLE TYPE</AttributeID>
+          <Name>VEHICLE TYPE</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="8d92c736-17c9-428c-8dd6-601624a4a2e4">
+          <AttributeID>VEHICLE DEFECT</AttributeID>
+          <Name>VEHICLE DEFECT</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="648a206d-3f23-4d02-af04-3a6bbb88bcbc">
+          <AttributeID>VEHICLE USE</AttributeID>
+          <Name>VEHICLE USE</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="5292947a-f902-474f-a7cb-826f1f284a1f">
+          <AttributeID>TRAVEL DIRECTION</AttributeID>
+          <Name>TRAVEL DIRECTION</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="39ad062c-8fa3-4292-87f1-585ae60343ea">
+          <AttributeID>MANEUVER</AttributeID>
+          <Name>MANEUVER</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="43dcce16-6e31-45be-ab3b-7e88679a3b3e">
+          <AttributeID>FIRST CONTACT POINT</AttributeID>
+          <Name>FIRST CONTACT POINT</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="3832b2a2-2c19-45ce-8422-ef472eaa2eb7">
+          <AttributeID>OCCUPANT COUNT</AttributeID>
+          <Name>OCCUPANT COUNT</Name>
+        </AttributeRelationship>
+      </AttributeRelationships>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="162a453e-88d8-4994-817a-82c3830d1868">
+      <ID>CRASH UNIT ID</ID>
+      <Name>CRASH UNIT ID</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="87b72a43-bf0b-45f9-bb9e-a5e58e6e8aea">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="ecf96811-4134-4df2-bb74-238de78d4f67">
+            <TableID>Group_ID_28_Vehicle</TableID>
+            <ColumnID>CRASH_UNIT_ID</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="994d4214-f0af-486e-9989-4daf95a08ae6">
+      <ID>UNIT NO</ID>
+      <Name>UNIT NO</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="6c984aa7-4d9f-43f1-a033-e9a82cb25a83">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="730c443b-6dfc-438c-840f-cbf4740606a9">
+            <TableID>Group_ID_28_Vehicle</TableID>
+            <ColumnID>UNIT_NO</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="c927591e-b4b4-428f-8f08-5d75cfa8246a">
+      <ID>MAKE</ID>
+      <Name>MAKE</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="63909bb5-cdc7-4b8e-90d4-fddd8571a880">
+          <DataType>WChar</DataType>
+          <DataSize>100</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="125ba385-ca98-43ba-819d-d5e3cad15dc5">
+            <TableID>Group_ID_28_Vehicle</TableID>
+            <ColumnID>MAKE</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="7e9e8764-5214-4470-be3f-0acde8251886">
+      <ID>MODEL</ID>
+      <Name>MODEL</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="9c325097-5164-495a-82eb-39a6e65241d6">
+          <DataType>WChar</DataType>
+          <DataSize>100</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="fc0f9b65-4bea-4838-942a-6c0a9e2092ed">
+            <TableID>Group_ID_28_Vehicle</TableID>
+            <ColumnID>MODEL</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="9180757e-99ef-4e23-b7d3-15f3b73f6dfa">
+      <ID>LIC STATE PLATE</ID>
+      <Name>LIC STATE PLATE</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="90a223b1-e699-4515-9a19-59075ad5cf43">
+          <DataType>WChar</DataType>
+          <DataSize>50</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="805772d7-709b-4554-83c0-c1277e5185da">
+            <TableID>Group_ID_28_Vehicle</TableID>
+            <ColumnID>LIC_STATE_PLATE</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="a67135fd-8117-4842-af37-f90376ddc8d2">
+      <ID>VEHICLE YEAR</ID>
+      <Name>VEHICLE YEAR</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="fce477dc-5e8d-4e8a-a594-f56c858ec20f">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="1003122f-e233-4a06-bcff-9c0aa61c40c4">
+            <TableID>Group_ID_28_Vehicle</TableID>
+            <ColumnID>VEHICLE_YEAR</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="e055a766-de79-4a37-8b95-0c5fb30c597a">
+      <ID>VEHICLE TYPE</ID>
+      <Name>VEHICLE TYPE</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="3c768565-e5b5-43e0-9d75-300db965c28a">
+          <DataType>WChar</DataType>
+          <DataSize>100</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="e2c29302-4df6-4db2-a6dd-144df5033398">
+            <TableID>Group_ID_28_Vehicle</TableID>
+            <ColumnID>VEHICLE_TYPE</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="56b2a2cc-a85d-445d-b59b-e63c36cf0f3a">
+      <ID>VEHICLE DEFECT</ID>
+      <Name>VEHICLE DEFECT</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="185ab901-f945-47e9-b6c6-e8440a8db08f">
+          <DataType>WChar</DataType>
+          <DataSize>100</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="c2a43187-a875-4308-9ab6-e9f1581c4688">
+            <TableID>Group_ID_28_Vehicle</TableID>
+            <ColumnID>VEHICLE_DEFECT</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="0f85535c-803c-4dc1-9ee2-123e13207984">
+      <ID>VEHICLE USE</ID>
+      <Name>VEHICLE USE</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="9725d1ac-62b0-4c9d-b38a-0a2d59d50831">
+          <DataType>WChar</DataType>
+          <DataSize>100</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="a7eb9001-bca1-432b-b771-c8685f992444">
+            <TableID>Group_ID_28_Vehicle</TableID>
+            <ColumnID>VEHICLE_USE</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="12e5fe9d-6e74-4013-8b14-5c2595d501c6">
+      <ID>TRAVEL DIRECTION</ID>
+      <Name>TRAVEL DIRECTION</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="2e20f653-33a0-4297-95c5-02ca6ab1b2c7">
+          <DataType>WChar</DataType>
+          <DataSize>100</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="5c2c85e8-0f94-4989-ad85-725e8b9bec21">
+            <TableID>Group_ID_28_Vehicle</TableID>
+            <ColumnID>TRAVEL_DIRECTION</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="e6c27b37-9b34-4765-b361-295f38507d94">
+      <ID>MANEUVER</ID>
+      <Name>MANEUVER</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="29a398b9-fa9d-446a-aa19-8e23e4fe5766">
+          <DataType>WChar</DataType>
+          <DataSize>100</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="15305fc9-1b09-4dc6-8084-2ccad13f8639">
+            <TableID>Group_ID_28_Vehicle</TableID>
+            <ColumnID>MANEUVER</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="dd6e87aa-a5fe-45f5-b7dc-4c4b74014c10">
+      <ID>FIRST CONTACT POINT</ID>
+      <Name>FIRST CONTACT POINT</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="6185243d-ff46-432b-8009-da8f047f05dd">
+          <DataType>WChar</DataType>
+          <DataSize>100</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="9feb6799-f111-411e-82c1-6c85e979ece0">
+            <TableID>Group_ID_28_Vehicle</TableID>
+            <ColumnID>FIRST_CONTACT_POINT</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="e2da1970-404c-4e7a-a787-602f54516d68">
+      <ID>OCCUPANT COUNT</ID>
+      <Name>OCCUPANT COUNT</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="c48d506d-6192-4d00-8d8b-f1f9664675b8">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="3810a022-7475-4da8-aa16-b910db52c862">
+            <TableID>Group_ID_28_Vehicle</TableID>
+            <ColumnID>OCCUPANT_COUNT</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+  </Attributes>
+  <Hierarchies>
+    <Hierarchy dwd:design-time-name="cede3705-bf21-457c-8ec9-90ffde44ecb7">
+      <ID>Gerarchia 1</ID>
+      <Name>Gerarchia 1</Name>
+      <Levels>
+        <Level dwd:design-time-name="a0b4972c-2498-4f49-9569-30ead77fcc2d">
+          <ID>MAKE</ID>
+          <Name>MAKE</Name>
+          <SourceAttributeID>MAKE</SourceAttributeID>
+        </Level>
+        <Level dwd:design-time-name="76547802-288d-4360-8dec-5509e6390f66">
+          <ID>MODEL</ID>
+          <Name>MODEL</Name>
+          <SourceAttributeID>MODEL</SourceAttributeID>
+        </Level>
+      </Levels>
+    </Hierarchy>
+  </Hierarchies>
+  <ddl300:ProcessingState>Unprocessed</ddl300:ProcessingState>
+</Dimension>

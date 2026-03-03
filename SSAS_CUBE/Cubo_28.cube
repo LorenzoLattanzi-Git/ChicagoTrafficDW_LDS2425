@@ -1,0 +1,1557 @@
+﻿<Cube xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="0d030907-86cc-47a1-a570-b0b17fe8da2d" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Cubo_28</ID>
+  <Name>Cubo_28</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+      <Value>
+        <dds xmlns="">
+          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="36" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-2827" scrolltop="-676" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="75" x="20355" y="11342" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="1" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+            <font>
+              <ddsxmlobjectstreamwrapper binary="01000000900180380100065461686f6d61" />
+            </font>
+            <mouseicon>
+              <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+            </mouseicon>
+          </diagram>
+          <layoutmanager>
+            <ddsxmlobj />
+          </layoutmanager>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Injury" left="16779" top="3464" logicalid="18" controlid="1" masterid="0" hint1="0" hint2="0" width="6332" height="3651" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000bc180000430e0000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="Group_ID_28_Injury" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Person" left="814" top="6933" logicalid="19" controlid="2" masterid="0" hint1="0" hint2="0" width="4586" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000ea11000088130000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="Group_ID_28_Person" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Geography" left="4184" top="0" logicalid="20" controlid="3" masterid="0" hint1="0" hint2="0" width="4604" height="3651" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000fc110000430e0000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="Group_ID_28_Geography" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Road_Conditions" left="4008" top="19501" logicalid="21" controlid="4" masterid="0" hint1="0" hint2="0" width="5115" height="4004" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000fb130000a40f0000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="Group_ID_28_Road_Conditions" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Cause" left="20" top="14333" logicalid="22" controlid="5" masterid="0" hint1="0" hint2="0" width="5380" height="1887" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000041500005f070000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="Group_ID_28_Cause" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Date" left="15050" top="8118" logicalid="23" controlid="6" masterid="0" hint1="0" hint2="0" width="4392" height="2240" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e000028110000c0080000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="Group_ID_28_Date" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Damage_To_User" left="7800" top="9221" logicalid="24" controlid="7" masterid="0" hint1="0" hint2="0" width="4322" height="4710" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000e210000066120000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="Group_ID_28_Damage_To_User" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Vehicle" left="11629" top="18970" logicalid="25" controlid="8" masterid="0" hint1="0" hint2="0" width="4445" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e00005d11000088130000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="Group_ID_28_Vehicle" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Crash" left="9965" top="70" logicalid="26" controlid="9" masterid="0" hint1="0" hint2="0" width="4551" height="3298" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000c7110000e20c0000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="Group_ID_28_Crash" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="11822" top="4890" logicalid="27" controlid="10" masterid="0" hint1="0" hint2="0" width="5257" height="5886" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="2" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_Damage_To_User_Injury]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="1" destid="7" sourceattachpoint="28" destattachpoint="19" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="16779" y="5289" />
+              <point x="14451" y="5289" />
+              <point x="14451" y="10476" />
+              <point x="12122" y="10476" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="5100" top="9034" logicalid="28" controlid="11" masterid="0" hint1="0" hint2="0" width="3000" height="1742" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="2" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_Damage_To_User_Person1]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="2" destid="7" sourceattachpoint="23" destattachpoint="18" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="5400" y="9433" />
+              <point x="6600" y="9433" />
+              <point x="6600" y="10476" />
+              <point x="7800" y="10476" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="6087" top="3152" logicalid="29" controlid="12" masterid="0" hint1="0" hint2="0" width="3074" height="6369" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="2" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_Damage_To_User_Geography]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="3" destid="7" sourceattachpoint="9" destattachpoint="2" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="6486" y="3651" />
+              <point x="6486" y="6436" />
+              <point x="8861" y="6436" />
+              <point x="8861" y="9221" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="6166" top="13631" logicalid="30" controlid="13" masterid="0" hint1="0" hint2="0" width="2995" height="6370" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="2" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_Damage_To_User_Road_Conditions]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="4" destid="7" sourceattachpoint="8" destattachpoint="3" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="6565" y="19501" />
+              <point x="6565" y="16716" />
+              <point x="8861" y="16716" />
+              <point x="8861" y="13931" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="5100" top="11826" logicalid="31" controlid="14" masterid="0" hint1="0" hint2="0" width="3000" height="3850" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="2" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_Damage_To_User_Cause]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="5" destid="7" sourceattachpoint="21" destattachpoint="24" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="5400" y="15276" />
+              <point x="6600" y="15276" />
+              <point x="6600" y="12126" />
+              <point x="7800" y="12126" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="11822" top="8289" logicalid="32" controlid="15" masterid="0" hint1="0" hint2="0" width="3528" height="4687" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="2" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_Damage_To_User_Date]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="6" destid="7" sourceattachpoint="14" destattachpoint="27" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="15050" y="8688" />
+              <point x="13586" y="8688" />
+              <point x="13586" y="12676" />
+              <point x="12122" y="12676" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="10211" top="2869" logicalid="33" controlid="16" masterid="0" hint1="0" hint2="0" width="2429" height="6652" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="2" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_Damage_To_User_Crash]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="9" destid="7" sourceattachpoint="7" destattachpoint="8" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="12240" y="3368" />
+              <point x="12240" y="6294" />
+              <point x="10511" y="6294" />
+              <point x="10511" y="9221" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="11311" top="13631" logicalid="34" controlid="17" masterid="0" hint1="0" hint2="0" width="1290" height="5839" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="2" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_Damage_To_User_Vehicle]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="8" destid="7" sourceattachpoint="0" destattachpoint="13" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="12201" y="18970" />
+              <point x="12201" y="16451" />
+              <point x="11611" y="16451" />
+              <point x="11611" y="13931" />
+            </connector>
+          </ddscontrol>
+        </dds>
+      </Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>-2827</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>-676</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>20</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>75</Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Dimensions>
+    <Dimension dwd:design-time-name="222220f8-e9fa-4520-a9f6-34d8e3e2cc46">
+      <ID>Damage To User</ID>
+      <Name>Damage To User</Name>
+      <DimensionID>Damage To User</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="00dd0fb4-36f3-4be8-afea-f798b8622ed2">
+          <AttributeID>FACT ID</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="99cc56d0-1558-40ff-af6b-22ac71b31e96">
+          <AttributeID>GEOGRAPHY ID</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="5a29fa13-120d-4788-8d8c-1689b2334cdf">
+          <AttributeID>CRASH DATE</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="eee6b530-7990-453c-9216-4f0caff4d873">
+          <AttributeID>INJURY ID</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="a0ffc040-9068-4e1b-9de6-76b090626efe">
+          <AttributeID>RD NO</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="6a4bfb25-d66f-46af-832e-9676ceb485f6">
+          <AttributeID>PERSON ID</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="a2a03ba5-36b1-4fd7-9404-0208e6a93c72">
+          <AttributeID>ROAD CONDITIONS ID</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="6f2915dc-0b23-4721-8c85-18b113ef9338">
+          <AttributeID>CAUSE ID</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="75309f6c-241b-4fe2-8db2-c694a2174147">
+          <AttributeID>VEHICLE ID</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="c156ceed-5a2f-4f3f-adf1-c6788b30be5b">
+          <AttributeID>DAMAGE</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="2d168e6b-5560-42da-a34c-41b07968837c">
+          <AttributeID>DAMAGE CATEGORY</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="e98eca6e-7947-48ad-b897-98ecf9afa048">
+      <ID>Geography</ID>
+      <Name>Geography</Name>
+      <DimensionID>Geography</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="ed39c430-24ac-48f4-b626-88c3aeaa4bbb">
+          <AttributeID>GEOGRAPHY ID</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="b62f0547-4e31-4930-b703-71fb5a08d353">
+          <AttributeID>STREET NAME</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="c1032afd-8741-45e5-8684-2e39b836a235">
+          <AttributeID>STREET NO</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="63cb82b7-16d2-488d-ba8b-ab75cfc27ebe">
+          <AttributeID>STREET DIRECTION</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="1c3e6b62-8aa1-4514-bdf2-b17b40629ecb">
+          <AttributeID>BEAT OF OCCURRENCE</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="54d46e2c-84b3-4b89-b6a1-68d535cc453f">
+          <AttributeID>LATITUDE</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="f413b398-4d66-4c10-8148-c561d264db03">
+          <AttributeID>LONGITUDE</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="9e308f66-70e5-48db-ac7d-af6668a66e6a">
+          <AttributeID>LOCATION</AttributeID>
+        </Attribute>
+      </Attributes>
+      <Hierarchies>
+        <Hierarchy dwd:design-time-name="bb41eaa1-cd65-4d08-a8b3-17e5fff6c16c">
+          <HierarchyID>Gerarchia</HierarchyID>
+        </Hierarchy>
+      </Hierarchies>
+    </Dimension>
+    <Dimension dwd:design-time-name="c8ac2572-cd41-4319-8258-433107f89e03">
+      <ID>Date</ID>
+      <Name>Date</Name>
+      <DimensionID>Date</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="37b768b9-2e81-4328-9e12-90f903de438e">
+          <AttributeID>CRASH DATE</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="76631d32-0211-48df-a7ec-8f391f3c6dd0">
+          <AttributeID>CRASH HOUR</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="9e0ee140-b47c-42b4-948f-5177d5a3d126">
+          <AttributeID>CRASH DAY OF WEEK</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="e7b6fec0-86e6-4d7b-bedf-40ded5d45d60">
+          <AttributeID>CRASH MONTH</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="48e1f38f-e074-4149-a9e0-e83c8978f599">
+          <AttributeID>CRASH QUARTER</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="5adf6433-514e-4fcb-bf4d-67aa8d74cce5">
+          <AttributeID>CRASH YEAR</AttributeID>
+        </Attribute>
+      </Attributes>
+      <Hierarchies>
+        <Hierarchy dwd:design-time-name="677c136c-ebc9-46aa-bfdd-903eff2e7b49">
+          <HierarchyID>Gerarchia</HierarchyID>
+        </Hierarchy>
+      </Hierarchies>
+    </Dimension>
+    <Dimension dwd:design-time-name="cb8f33ac-6956-49ac-9ebe-f717ac842c4b">
+      <ID>Injury</ID>
+      <Name>Injury</Name>
+      <DimensionID>Injury</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="0113a0af-0f43-4f82-8fe2-10d0a9c050c2">
+          <AttributeID>INJURY ID</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="0136710c-175a-4754-8ad8-0f97d134feb2">
+          <AttributeID>INJURIES NON INCAPACITATING</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="d7c6b42d-4865-4ed8-b5d1-2556f35f6844">
+          <AttributeID>INJURIES REPORTED NOT EVIDENT</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="31560b20-1b55-4cf1-9640-a91229def369">
+          <AttributeID>INJURIES NO INDICATION</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="713d15e6-cfb1-46ca-8f51-350b99c90019">
+          <AttributeID>INJURIES UNKNOWN</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="a8666d4a-2eb8-4274-a5d8-5c2d1d933e99">
+          <AttributeID>INJURIES FATAL</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="bbd9fa68-c9db-496a-80de-7b4d747d926a">
+          <AttributeID>INJURIES INCAPACITATING</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="592aa8ad-ac99-40f3-bd02-adcecea8a415">
+          <AttributeID>MOST SEVERE INJURY</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="6462b473-2229-4a79-b0c7-2067fbee8735">
+      <ID>Crash</ID>
+      <Name>Crash</Name>
+      <DimensionID>Crash</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="c10b3083-acc3-47ec-b5c4-7023072c5f91">
+          <AttributeID>RD NO</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="c3d4cd55-3dca-4436-a9e2-9d8f502f01bc">
+          <AttributeID>REPORT TYPE</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="0793dfb3-491c-48f9-8aa2-c78a3195f8a9">
+          <AttributeID>FIRST CRASH TYPE</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="4d9b2b99-1fb6-4024-9bea-f4b12109a2bf">
+          <AttributeID>CRASH TYPE</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="1e969880-8056-4156-833d-35d486cf9f82">
+          <AttributeID>NUM UNITS</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="9aa5ce78-25cb-4578-8bca-4653395ff64d">
+          <AttributeID>DATE POLICE NOTIFIED</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="0a539124-223b-405e-b2d7-b7ad221bef95">
+          <AttributeID>WEATHER CONDITIONS</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="80b2290a-b87b-446e-a17e-734b8765be1b">
+      <ID>Person</ID>
+      <Name>Person</Name>
+      <DimensionID>Person</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="8369224d-d46e-4501-a4f0-c2febbd688f9">
+          <AttributeID>PERSON ID</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="84aa7fbd-9ed5-405f-a9fa-37f3bf9df24a">
+          <AttributeID>CITY</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="456c81e1-75aa-496e-827d-f2ae0178ea3c">
+          <AttributeID>STATE</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="4c0e3b53-bd33-49b1-b4e9-8faf38c3fd07">
+          <AttributeID>AGE</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="fe810b76-26ba-4269-875d-41416311aede">
+          <AttributeID>SEX</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="a5a79220-beb1-492a-8984-f343cdb685fc">
+          <AttributeID>PERSON TYPE</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="29a476c9-0772-4b13-8797-a39d528d8171">
+          <AttributeID>INJURY CLASSIFICATION</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="60d15757-eefe-4d7b-9f4b-784b723b5257">
+          <AttributeID>PHYSICAL CONDITION</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="28ce1a97-150f-49b3-a778-82eb355d2dd9">
+          <AttributeID>BAC RESULT</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="a0221fe0-06c2-4c14-a04c-e86c5a9107b6">
+          <AttributeID>SAFETY EQUIPMENT</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="f739201b-0165-46c0-9c54-1864df99c4a2">
+          <AttributeID>EJECTION</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="055ee1c2-3060-4432-b1c6-776dd58936d9">
+          <AttributeID>AIRBAG DEPLOYED</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="4988b23d-9b98-4d41-9f82-ee6ade253379">
+          <AttributeID>DRIVER ACTION</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="e781ce0a-2268-4b4f-ba37-bd741fdf31a4">
+          <AttributeID>DRIVER VISION</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="c96d3429-60d5-4a28-b98c-a4490fbf7f33">
+      <ID>Road Conditions</ID>
+      <Name>Road Conditions</Name>
+      <DimensionID>Road Conditions</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="76905308-c29f-4e50-a67c-b95a5f84025a">
+          <AttributeID>ROAD CONDITIONS ID</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="79a2e7d7-94df-41e4-a4f7-9954aea85d59">
+          <AttributeID>POSTED SPEED LIMIT</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="40b53264-2e07-45c8-b741-384b7b76c2b4">
+          <AttributeID>TRAFFIC CONTROL DEVICE</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="4ba78021-71c2-481f-bf5d-4387154cdb83">
+          <AttributeID>DEVICE CONDITIONS</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="c8baab2a-eee4-4a97-a5d7-4793cbee188e">
+          <AttributeID>LIGHTING CONDITIONS</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="7f0569bb-1531-44b3-9dea-646f285c6f69">
+          <AttributeID>TRAFFICWAY TYPE</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="98aebc34-ee3e-4c58-a5ab-623e4880be60">
+          <AttributeID>ALIGNMENT</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="188530a2-7c23-4746-9ed9-8aeacb560181">
+          <AttributeID>ROADWAY SURFACE COND</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="4bf48414-7d7f-4950-beb7-edfa90f89416">
+          <AttributeID>ROAD DEFECT</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="bf98df99-fb7f-4108-a121-bdc974fa9c71">
+      <ID>Cause</ID>
+      <Name>Cause</Name>
+      <DimensionID>Cause</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="a3645270-1a8b-4005-828f-d1d72ff1fb27">
+          <AttributeID>CAUSE ID</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="4d742bfd-6425-4556-ab60-7b6bf053a1e2">
+          <AttributeID>PRIM CONTRIBUTORY CAUSE</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="2839a8e0-4560-46e7-a2cc-e558bbc74892">
+          <AttributeID>SEC CONTRIBUTORY CAUSE</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="e5071424-8e83-4c08-a5f0-be9ef2455de3">
+      <ID>Vehicle</ID>
+      <Name>Vehicle</Name>
+      <DimensionID>Vehicle</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="441a442a-ebd2-4de3-9865-35b8b788095f">
+          <AttributeID>VEHICLE ID</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="4abd4e3f-4338-4df9-8faf-1f22c00c011c">
+          <AttributeID>CRASH UNIT ID</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="45aca90a-828d-4341-8fc9-00e78e178c0e">
+          <AttributeID>UNIT NO</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="19fc4875-514b-4955-a82c-1d325e317475">
+          <AttributeID>MAKE</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="5ec40abe-f9c1-4c45-b774-dd9d485529f4">
+          <AttributeID>MODEL</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="97728c0f-f611-4a04-9172-36a9424604dc">
+          <AttributeID>LIC STATE PLATE</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="9050a8d9-9f6d-4de8-8950-1d6748001ce7">
+          <AttributeID>VEHICLE YEAR</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="48eee105-54ea-4d56-831f-0ec751237fa7">
+          <AttributeID>VEHICLE TYPE</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="d3efb4d8-b8c4-4531-88ae-9e9f678bf78d">
+          <AttributeID>VEHICLE DEFECT</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="d0429cbf-9dd1-4caf-80f6-4657c8ce4883">
+          <AttributeID>VEHICLE USE</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="21d891fc-488a-4f8d-8622-b08f164db2be">
+          <AttributeID>TRAVEL DIRECTION</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="049c3f96-f031-45c3-a2bd-afc3c23c0e67">
+          <AttributeID>MANEUVER</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="067ed625-fb31-4a45-81e1-65221e305a0e">
+          <AttributeID>FIRST CONTACT POINT</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="0a12193c-13b3-466b-a1ad-0c040fba569e">
+          <AttributeID>OCCUPANT COUNT</AttributeID>
+        </Attribute>
+      </Attributes>
+      <Hierarchies>
+        <Hierarchy dwd:design-time-name="34b14378-a8c3-45a6-89de-4acfd3185f72">
+          <HierarchyID>Gerarchia 1</HierarchyID>
+        </Hierarchy>
+      </Hierarchies>
+    </Dimension>
+  </Dimensions>
+  <MeasureGroups>
+    <MeasureGroup dwd:design-time-name="cad2de49-4c7b-418e-813f-cafbef1debb3">
+      <ID>Damage To User</ID>
+      <Name>Damage To User</Name>
+      <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+      <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+      <State>Unprocessed</State>
+      <Measures>
+        <Measure dwd:design-time-name="d11dc7bf-9428-4aa8-9f4d-caf352720ba1">
+          <ID>DAMAGE</ID>
+          <Name>DAMAGE</Name>
+          <Source dwd:design-time-name="ee0885bf-3a12-487d-896e-bf356f72caed">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="7a75b73c-737c-4145-8d0b-43c1d1d42a1a">
+              <TableID>Group_ID_28_Damage_To_User</TableID>
+              <ColumnID>DAMAGE</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="8a2c979a-4af6-460d-bcbc-fb5a84ff789a">
+          <ID>Conteggio di Damage To User</ID>
+          <Name>Conteggio di Damage To User</Name>
+          <AggregateFunction>Count</AggregateFunction>
+          <Source dwd:design-time-name="a76f55ea-20a1-4761-accd-e27cbc5c386c">
+            <DataType>Integer</DataType>
+            <DataSize>4</DataSize>
+            <Source xsi:type="RowBinding" dwd:design-time-name="2a48c1f4-032f-4fa4-b19d-560600fede4e">
+              <TableID>Group_ID_28_Damage_To_User</TableID>
+            </Source>
+          </Source>
+        </Measure>
+      </Measures>
+      <StorageMode>Molap</StorageMode>
+      <ProcessingMode>Regular</ProcessingMode>
+      <Dimensions>
+        <Dimension xsi:type="DegenerateMeasureGroupDimension" dwd:design-time-name="43e18d28-accd-4455-8221-ef3d64a046a2">
+          <CubeDimensionID>Damage To User</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="21cbc207-c288-46b5-8e7f-344552119352">
+              <AttributeID>FACT ID</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="3aaeda8e-ac50-425c-98b7-6cf5ec5a095a">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="e4803975-1e29-46f0-8d1b-a10a189b2c3c">
+                    <TableID>Group_ID_28_Damage_To_User</TableID>
+                    <ColumnID>FACT_ID</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="64e1307e-1e05-47c1-bc71-c4433f138314">
+          <CubeDimensionID>Geography</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="66f8fa0c-949a-4f79-a816-58ec8e935ef7">
+              <AttributeID>GEOGRAPHY ID</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="dc1345e1-5b88-4c2f-8d54-cbde53a9897e">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="64df9c81-cacf-4228-90d5-a9dc3e109304">
+                    <TableID>Group_ID_28_Damage_To_User</TableID>
+                    <ColumnID>GEOGRAPHY_ID</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="153e5f96-f297-45dc-8802-862322cc05b7">
+          <CubeDimensionID>Date</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="d1181e19-5af4-48be-ae03-36c448b36ff4">
+              <AttributeID>CRASH DATE</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="e87850eb-b9fd-428e-a05a-2cef8b09bcb1">
+                  <DataType>Date</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="3861e397-a236-4833-a4f8-b51398c40cf2">
+                    <TableID>Group_ID_28_Damage_To_User</TableID>
+                    <ColumnID>CRASH_DATE</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="f2df6a1a-82c7-40ff-bbde-cee7de1ed8b2">
+          <CubeDimensionID>Injury</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="0ed300c7-9b25-433c-8fef-8ebf67cd0054">
+              <AttributeID>INJURY ID</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="3cb3edad-51c4-4e4c-8418-8c0d06a93eb6">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="bab72052-4d34-425f-b462-ae970993c0dd">
+                    <TableID>Group_ID_28_Damage_To_User</TableID>
+                    <ColumnID>INJURY_ID</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="6bfc69d1-0994-4a1a-974b-183c0b08155b">
+          <CubeDimensionID>Crash</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="f9853b66-027c-4a4c-a575-296933c98f20">
+              <AttributeID>RD NO</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="2e47325e-1b98-415d-82d3-853c33557dae">
+                  <DataType>WChar</DataType>
+                  <DataSize>15</DataSize>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="ee24bfe9-ae8f-4876-8872-eae69a78ee0f">
+                    <TableID>Group_ID_28_Damage_To_User</TableID>
+                    <ColumnID>RD_NO</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="e32ae91b-e1fc-46e9-9398-6372b3660b3f">
+          <CubeDimensionID>Person</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="b27f9a15-7b29-4c9e-9dfa-2e0d9b52bec9">
+              <AttributeID>PERSON ID</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="bd809454-6863-4a5a-8a8b-72f913b5ded8">
+                  <DataType>WChar</DataType>
+                  <DataSize>50</DataSize>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="ac7fc77a-534e-4049-9a92-eaa1867ee5ee">
+                    <TableID>Group_ID_28_Damage_To_User</TableID>
+                    <ColumnID>PERSON_ID</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="70317c4e-a590-4c71-a23a-aa182335674e">
+          <CubeDimensionID>Road Conditions</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="ccc31662-faa3-43fc-8d81-7eb256a3c541">
+              <AttributeID>ROAD CONDITIONS ID</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="6e9c951c-9bcc-4904-8b40-941151e81562">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="8a9ec2f7-f161-4806-b38d-bde6dee8515d">
+                    <TableID>Group_ID_28_Damage_To_User</TableID>
+                    <ColumnID>ROAD_CONDITIONS_ID</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="1c0dc236-2419-47fa-8620-094e3d60fc88">
+          <CubeDimensionID>Cause</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="cda214c0-9b04-4ab1-99f5-23aafe24c3de">
+              <AttributeID>CAUSE ID</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="778f47d7-28ec-4362-89fc-e905c7633899">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="98c21fbe-17e9-48fb-9f45-1ee35a916da6">
+                    <TableID>Group_ID_28_Damage_To_User</TableID>
+                    <ColumnID>CAUSE_ID</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="e5975926-f1f6-4458-bd49-653877a74fc9">
+          <CubeDimensionID>Vehicle</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="42030016-8f18-4ed5-bed0-b16821b5baf1">
+              <AttributeID>VEHICLE ID</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="1e1aef7f-5363-4fd6-8bd4-9f428d7e7806">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="85b487bd-5181-4519-9043-519595318a68">
+                    <TableID>Group_ID_28_Damage_To_User</TableID>
+                    <ColumnID>VEHICLE_ID</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+      </Dimensions>
+      <Partitions />
+    </MeasureGroup>
+    <MeasureGroup dwd:design-time-name="e34d8318-e8ac-4062-a799-c909a2b06ee9">
+      <ID>Damage To User 1</ID>
+      <Name>Damage To User 1</Name>
+      <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+      <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+      <State>Unprocessed</State>
+      <Measures>
+        <Measure dwd:design-time-name="2e01bad2-b973-4b69-b242-a2964ef80ebd">
+          <ID>Conteggio valori univoci di RD NO</ID>
+          <Name>RDNO_COUNT</Name>
+          <AggregateFunction>DistinctCount</AggregateFunction>
+          <DataType>Integer</DataType>
+          <Source dwd:design-time-name="e43a36b9-d9d6-4dd5-bca9-65bebdf2773c">
+            <DataType>WChar</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="4d799624-45da-436d-8c5e-ff4f922f8f3d">
+              <TableID>Group_ID_28_Damage_To_User</TableID>
+              <ColumnID>RD_NO</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+      </Measures>
+      <StorageMode>Molap</StorageMode>
+      <ProcessingMode>Regular</ProcessingMode>
+      <Dimensions>
+        <Dimension xsi:type="DegenerateMeasureGroupDimension" dwd:design-time-name="457fd744-f98d-448a-a191-f1db7c4c475b">
+          <CubeDimensionID>Damage To User</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="cdeef226-64dc-4041-97b8-b59db3050a36">
+              <AttributeID>FACT ID</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="53482d53-9c08-4bf9-8926-acd8cda6293d">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="992b0077-ffd2-4b63-a546-98c9cf59a416">
+                    <TableID>Group_ID_28_Damage_To_User</TableID>
+                    <ColumnID>FACT_ID</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="7bd783ca-ecb6-4a1e-9f31-101219c9129c">
+          <CubeDimensionID>Geography</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="25a74d3b-e735-441e-ad27-294a2959e308">
+              <AttributeID>GEOGRAPHY ID</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="6e03b4ce-17ce-4a0f-8a48-9f87193c1f9d">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="54260566-2212-4607-8609-ebc0c833f652">
+                    <TableID>Group_ID_28_Damage_To_User</TableID>
+                    <ColumnID>GEOGRAPHY_ID</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="af2ca122-ff45-45c9-86da-27626111c360">
+          <CubeDimensionID>Date</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="f25407c0-ad46-4971-804b-dfdb1ab60c2c">
+              <AttributeID>CRASH DATE</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="6aeb39ef-69fd-465c-a3c5-75c03d12f274">
+                  <DataType>Date</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="c0527377-151b-455d-b7c0-a32a216f79c5">
+                    <TableID>Group_ID_28_Damage_To_User</TableID>
+                    <ColumnID>CRASH_DATE</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="38f91527-e2b5-4afe-a2a3-82d0b80d691b">
+          <CubeDimensionID>Injury</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="1398264c-210c-4293-b0bc-c09e2c01921d">
+              <AttributeID>INJURY ID</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="9774780f-368c-4512-bc6a-675302e74a82">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="7c312ec4-37cc-49c5-8af0-9c9523ab4361">
+                    <TableID>Group_ID_28_Damage_To_User</TableID>
+                    <ColumnID>INJURY_ID</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="4f4aef12-ba6c-4bb8-b405-0564d5f8e35a">
+          <CubeDimensionID>Crash</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="cca7b9bd-7f8d-41b6-b853-2f9af384c42e">
+              <AttributeID>RD NO</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="69028805-9bd8-4cd8-8881-a863d2f1c26d">
+                  <DataType>WChar</DataType>
+                  <DataSize>15</DataSize>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="16f262e6-cae7-4ea2-abb9-e2f6a0f41958">
+                    <TableID>Group_ID_28_Damage_To_User</TableID>
+                    <ColumnID>RD_NO</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="b51690d6-6001-4e12-b3f0-8abf264a0bfd">
+          <CubeDimensionID>Person</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="f4f01e4c-4815-423e-9857-a7bbecc0254e">
+              <AttributeID>PERSON ID</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="6858e7f0-f2e0-48c5-8d59-d0240ebcd815">
+                  <DataType>WChar</DataType>
+                  <DataSize>50</DataSize>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="ee8e8353-d6fd-48da-944c-d2891f359ddc">
+                    <TableID>Group_ID_28_Damage_To_User</TableID>
+                    <ColumnID>PERSON_ID</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="3d5f47e9-6553-4bae-911d-abd53d060641">
+          <CubeDimensionID>Road Conditions</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="4b7db2d8-07ef-40a1-b206-afdcfb8c9690">
+              <AttributeID>ROAD CONDITIONS ID</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="51e85751-b6d9-484c-a8ba-679379377a75">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="697a6f14-94b0-483b-bbad-7e68b376a944">
+                    <TableID>Group_ID_28_Damage_To_User</TableID>
+                    <ColumnID>ROAD_CONDITIONS_ID</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="d6b89799-04da-41c4-b9d7-0300ab677b1b">
+          <CubeDimensionID>Cause</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="af46a015-e0a5-4c95-bece-91d2044297f9">
+              <AttributeID>CAUSE ID</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="9d6a0542-e9d5-4278-be85-c9d6128d6dac">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="e81885e8-ad3c-4041-96af-1068900972d2">
+                    <TableID>Group_ID_28_Damage_To_User</TableID>
+                    <ColumnID>CAUSE_ID</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="6e6a6102-4a45-4c74-a049-87ccde8f7e97">
+          <CubeDimensionID>Vehicle</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="8350ecfa-f817-4d63-b026-02b7538fcd37">
+              <AttributeID>VEHICLE ID</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="6ff5f56a-5575-4975-9daa-98f6bde25bcd">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="0e9adf28-678e-420d-9866-b0eee63e0884">
+                    <TableID>Group_ID_28_Damage_To_User</TableID>
+                    <ColumnID>VEHICLE_ID</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+      </Dimensions>
+      <Partitions />
+    </MeasureGroup>
+    <MeasureGroup dwd:design-time-name="0bad3037-9e11-46ba-ad01-3d8474df9828">
+      <ID>Damage To User 2</ID>
+      <Name>Damage To User 2</Name>
+      <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+      <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+      <State>Unprocessed</State>
+      <Measures>
+        <Measure dwd:design-time-name="32656e94-3ae8-4e4c-9f77-4a5df2670250">
+          <ID>Conteggio valori univoci di PERSON ID</ID>
+          <Name>PERSONID_COUNT</Name>
+          <AggregateFunction>DistinctCount</AggregateFunction>
+          <DataType>Integer</DataType>
+          <Source dwd:design-time-name="fb140412-6e68-4bec-a611-cd6fd7ea5328">
+            <DataType>WChar</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="8f3706da-fdc6-4206-b002-5838a88f61f8">
+              <TableID>Group_ID_28_Damage_To_User</TableID>
+              <ColumnID>PERSON_ID</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+      </Measures>
+      <StorageMode>Molap</StorageMode>
+      <ProcessingMode>Regular</ProcessingMode>
+      <Dimensions>
+        <Dimension xsi:type="DegenerateMeasureGroupDimension" dwd:design-time-name="805b1887-5f03-4ca5-823b-e0b925e1ee44">
+          <CubeDimensionID>Damage To User</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="5483f9d8-aa65-458e-a51d-ed15c79e6bc7">
+              <AttributeID>FACT ID</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="8b321d97-5aee-4cda-965c-07fb3b884b53">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="a870e51e-f278-4711-a837-c9eb09aad49a">
+                    <TableID>Group_ID_28_Damage_To_User</TableID>
+                    <ColumnID>FACT_ID</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="837c1a15-da3a-42d3-976b-d9c6b41ef973">
+          <CubeDimensionID>Geography</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="a7df84f1-24a0-44bc-8848-6bcad2e6fecb">
+              <AttributeID>GEOGRAPHY ID</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="037903ad-9170-4b45-857c-6af8ba32f956">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="1e8a1036-ae87-4eb9-a59b-2dd3fd55d697">
+                    <TableID>Group_ID_28_Damage_To_User</TableID>
+                    <ColumnID>GEOGRAPHY_ID</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="c0b94215-06e4-448a-a1f0-23397ce9d472">
+          <CubeDimensionID>Date</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="1918dfc5-3183-484c-a0df-07b6a1776268">
+              <AttributeID>CRASH DATE</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="aa7ca834-3fe7-4f84-9536-655779adaf53">
+                  <DataType>Date</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="74bf34fd-806d-4e4a-b71b-c1cb62f56975">
+                    <TableID>Group_ID_28_Damage_To_User</TableID>
+                    <ColumnID>CRASH_DATE</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="c23d4e77-763b-49c9-b6ca-c0575424d514">
+          <CubeDimensionID>Injury</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="94b21a1a-71ce-4d35-bf73-8cd0bf81571a">
+              <AttributeID>INJURY ID</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="f989e27e-6c9c-4567-83f1-18cda9920344">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="1fea7038-ab52-4e11-b1f5-dc308d9c6132">
+                    <TableID>Group_ID_28_Damage_To_User</TableID>
+                    <ColumnID>INJURY_ID</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="ec71278a-e7d8-47ff-9353-8f6137c3b990">
+          <CubeDimensionID>Crash</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="712a359a-7c89-463e-a5d0-da2a6efbe61d">
+              <AttributeID>RD NO</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="8621cb26-8596-4228-b55b-d2bebeafcd3e">
+                  <DataType>WChar</DataType>
+                  <DataSize>15</DataSize>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="c3971d92-83fb-493b-bec1-4b1fe9edc0f6">
+                    <TableID>Group_ID_28_Damage_To_User</TableID>
+                    <ColumnID>RD_NO</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="c5b0fcb1-5f40-4b9e-a82a-c330839dcb2c">
+          <CubeDimensionID>Person</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="1ed7e018-8994-4c66-8464-6c9ada61f0c3">
+              <AttributeID>PERSON ID</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="39d26634-7679-467c-bdf5-140db61aaf34">
+                  <DataType>WChar</DataType>
+                  <DataSize>50</DataSize>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="3b25d50e-3098-4029-978c-715e72594e41">
+                    <TableID>Group_ID_28_Damage_To_User</TableID>
+                    <ColumnID>PERSON_ID</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="ad5c60bb-0569-467f-b8a6-322160255867">
+          <CubeDimensionID>Road Conditions</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="33159b9a-93a4-4ae9-9ea1-5dc8d07569c8">
+              <AttributeID>ROAD CONDITIONS ID</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="c0b25b0b-7ff7-4dfd-bfee-39d932de3bb4">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="83118a52-10cb-4cdb-a12f-b647753d5b04">
+                    <TableID>Group_ID_28_Damage_To_User</TableID>
+                    <ColumnID>ROAD_CONDITIONS_ID</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="1538fde2-15b2-45b4-ae5a-412603289852">
+          <CubeDimensionID>Cause</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="642eb301-9553-4e94-a77b-57b475b7a8da">
+              <AttributeID>CAUSE ID</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="54386402-b21d-45f9-bcb3-d2342df3e00e">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="567e9031-53cd-439d-9be3-7aa131a728a9">
+                    <TableID>Group_ID_28_Damage_To_User</TableID>
+                    <ColumnID>CAUSE_ID</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="7de6f1d1-5d05-4e98-bd91-97c16bed538e">
+          <CubeDimensionID>Vehicle</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="0c509869-ae34-4d7b-805e-7660a935cf78">
+              <AttributeID>VEHICLE ID</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="a9f593d2-0906-4f56-a6bc-2902f7418af6">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="899a4ad6-ff97-4fb4-a5e1-310ee82de222">
+                    <TableID>Group_ID_28_Damage_To_User</TableID>
+                    <ColumnID>VEHICLE_ID</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+      </Dimensions>
+      <Partitions />
+    </MeasureGroup>
+    <MeasureGroup dwd:design-time-name="dc0ad702-a4d6-4b36-9d16-d8f68b2e7089">
+      <ID>Damage To User 3</ID>
+      <Name>Damage To User 3</Name>
+      <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+      <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+      <State>Unprocessed</State>
+      <Measures>
+        <Measure dwd:design-time-name="0a747ab8-7786-4c6c-8144-43922f47b69c">
+          <ID>Conteggio valori univoci di VEHICLE ID</ID>
+          <Name>VEHICLEID_COUNT</Name>
+          <AggregateFunction>DistinctCount</AggregateFunction>
+          <DataType>Integer</DataType>
+          <Source dwd:design-time-name="9e841d63-7281-4221-9a00-e4c11a5fc6e5">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="9a389165-e4a1-4974-97bc-d9a3e727f92c">
+              <TableID>Group_ID_28_Damage_To_User</TableID>
+              <ColumnID>VEHICLE_ID</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+      </Measures>
+      <StorageMode>Molap</StorageMode>
+      <ProcessingMode>Regular</ProcessingMode>
+      <Dimensions>
+        <Dimension xsi:type="DegenerateMeasureGroupDimension" dwd:design-time-name="d8428fb5-509f-469c-a7ed-894ae377d172">
+          <CubeDimensionID>Damage To User</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="bf6ea4c8-fe0c-4e81-a7ce-987b12973e97">
+              <AttributeID>FACT ID</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="4154125f-4787-448f-b619-1d51ec50dd54">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="1c431461-4880-48d5-a116-f44ed8e76a27">
+                    <TableID>Group_ID_28_Damage_To_User</TableID>
+                    <ColumnID>FACT_ID</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="c9ac97b0-024e-443c-a25c-829309c69553">
+          <CubeDimensionID>Geography</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="d26624c0-545f-4729-af12-8fc55a89bf4e">
+              <AttributeID>GEOGRAPHY ID</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="a474d0e5-c98e-4c65-997c-8b5757f6842b">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="edd308f9-389d-4c23-bbd7-899cc7e0ddf7">
+                    <TableID>Group_ID_28_Damage_To_User</TableID>
+                    <ColumnID>GEOGRAPHY_ID</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="ae32f1bc-e449-46b3-aea4-5f61eb2e1211">
+          <CubeDimensionID>Date</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="90d72c1b-f836-43eb-9c22-fafc852035bb">
+              <AttributeID>CRASH DATE</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="c98f084b-a834-4ad2-b693-82bd0b9d3710">
+                  <DataType>Date</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="dbb11239-7622-4602-b172-a9e42183401d">
+                    <TableID>Group_ID_28_Damage_To_User</TableID>
+                    <ColumnID>CRASH_DATE</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="b8689dba-8a73-48d2-875d-c52b3697c480">
+          <CubeDimensionID>Injury</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="a478bde6-f36c-41e1-9270-94fbc96b99af">
+              <AttributeID>INJURY ID</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="bd6cdd3e-a39a-4b00-aa32-b580c7fa8136">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="87adb0e3-9039-4ece-824e-4d8ac89e697f">
+                    <TableID>Group_ID_28_Damage_To_User</TableID>
+                    <ColumnID>INJURY_ID</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="43e6adb5-050e-4a1d-b703-8e7ada3e53a0">
+          <CubeDimensionID>Crash</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="816aa363-7e09-41fd-9cac-32f7cb75f759">
+              <AttributeID>RD NO</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="785c4b63-8d09-4942-bc51-1beb26affe29">
+                  <DataType>WChar</DataType>
+                  <DataSize>15</DataSize>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="16878719-245e-4be1-a2de-9c1bca2a979b">
+                    <TableID>Group_ID_28_Damage_To_User</TableID>
+                    <ColumnID>RD_NO</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="56fb3991-0ed1-4311-a9f8-ae244eee2eb1">
+          <CubeDimensionID>Person</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="db76779e-e4e9-4042-b0c2-a8871ddaedfe">
+              <AttributeID>PERSON ID</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="caff5e32-d2cf-45ca-82cf-8fd30af0f20e">
+                  <DataType>WChar</DataType>
+                  <DataSize>50</DataSize>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="3a859dfb-16fd-4e9b-aa4e-7bcf9dddf4c4">
+                    <TableID>Group_ID_28_Damage_To_User</TableID>
+                    <ColumnID>PERSON_ID</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="3b64f612-d716-4e37-85c9-41b8484b20de">
+          <CubeDimensionID>Road Conditions</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="739d00d6-868a-49ca-8abc-a2e330de4b11">
+              <AttributeID>ROAD CONDITIONS ID</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="05e3fd22-15e3-43b4-99b2-0a99a8e942b7">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="4cdc7365-1fcb-4fa3-bdbc-09b9199b6aa9">
+                    <TableID>Group_ID_28_Damage_To_User</TableID>
+                    <ColumnID>ROAD_CONDITIONS_ID</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="214b247e-3a82-4fb4-a7c6-7a2b93b2850c">
+          <CubeDimensionID>Cause</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="028c228f-7c9b-45d0-a167-d807f37cd4b2">
+              <AttributeID>CAUSE ID</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="573d09f5-cf6e-4fb4-be62-cbed8086a937">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="9452f8ff-6bd9-4b26-9a79-c3359613ed8f">
+                    <TableID>Group_ID_28_Damage_To_User</TableID>
+                    <ColumnID>CAUSE_ID</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="aea7e6d6-0690-467d-a3c4-74c2eb568d7f">
+          <CubeDimensionID>Vehicle</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="870c648b-57e0-427a-abe1-d968236713e6">
+              <AttributeID>VEHICLE ID</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="3bb0e0f2-a97f-4d1a-9d99-37c39a4f5185">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="c9b60002-168c-49f6-bfb2-0d34fb9454cb">
+                    <TableID>Group_ID_28_Damage_To_User</TableID>
+                    <ColumnID>VEHICLE_ID</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+      </Dimensions>
+      <Partitions />
+    </MeasureGroup>
+    <MeasureGroup dwd:design-time-name="4f656e94-7970-462c-89cc-3577ad1c4b7d">
+      <ID>Person</ID>
+      <Name>Person</Name>
+      <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+      <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+      <State>Unprocessed</State>
+      <Measures>
+        <Measure dwd:design-time-name="75deefa5-4206-4292-96d2-6ecace66e320">
+          <ID>Conteggio di Person</ID>
+          <Name>Conteggio di Person</Name>
+          <AggregateFunction>Count</AggregateFunction>
+          <Source dwd:design-time-name="72a04c4f-de2e-4ea5-93fe-0196e15b53f1">
+            <DataType>Integer</DataType>
+            <DataSize>4</DataSize>
+            <Source xsi:type="RowBinding" dwd:design-time-name="0d40c4a5-ab02-4395-b246-b94d5bf16440">
+              <TableID>Group_ID_28_Person</TableID>
+            </Source>
+          </Source>
+        </Measure>
+      </Measures>
+      <StorageMode>Molap</StorageMode>
+      <ProcessingMode>Regular</ProcessingMode>
+      <Dimensions>
+        <Dimension xsi:type="DegenerateMeasureGroupDimension" dwd:design-time-name="98c8c468-766d-4418-b9e3-074333bba814">
+          <CubeDimensionID>Person</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="2ca568c0-6254-47e6-914a-d7d0024c786d">
+              <AttributeID>PERSON ID</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="7e037eab-e876-43d8-a323-756fc213f7c6">
+                  <DataType>WChar</DataType>
+                  <DataSize>50</DataSize>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="63078374-c5a0-44b1-92a8-a607d87c185f">
+                    <TableID>Group_ID_28_Person</TableID>
+                    <ColumnID>PERSON_ID</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+      </Dimensions>
+      <Partitions />
+    </MeasureGroup>
+    <MeasureGroup dwd:design-time-name="0375581a-3bd1-4bba-9516-3193f7baecbf">
+      <ID>Crash</ID>
+      <Name>Crash</Name>
+      <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+      <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+      <State>Unprocessed</State>
+      <Measures>
+        <Measure dwd:design-time-name="7822ed32-59f6-4ca7-9639-9dbab1788924">
+          <ID>NUM UNITS</ID>
+          <Name>NUM UNITS</Name>
+          <Source dwd:design-time-name="fcddb692-d333-48fc-a0ae-526c3b85ab56">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="61974ef0-2c22-4907-be29-82fc1674f94c">
+              <TableID>Group_ID_28_Crash</TableID>
+              <ColumnID>NUM_UNITS</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="f8852ca6-9526-40a4-9bc2-5154bd7a2084">
+          <ID>Conteggio di Crash</ID>
+          <Name>Conteggio di Crash</Name>
+          <AggregateFunction>Count</AggregateFunction>
+          <Source dwd:design-time-name="7944dae8-f549-4528-9f89-31e10494155f">
+            <DataType>Integer</DataType>
+            <DataSize>4</DataSize>
+            <Source xsi:type="RowBinding" dwd:design-time-name="12f792a3-60f4-4da8-8282-79124791da8d">
+              <TableID>Group_ID_28_Crash</TableID>
+            </Source>
+          </Source>
+        </Measure>
+      </Measures>
+      <StorageMode>Molap</StorageMode>
+      <ProcessingMode>Regular</ProcessingMode>
+      <Dimensions>
+        <Dimension xsi:type="DegenerateMeasureGroupDimension" dwd:design-time-name="18d0f9c6-d4e4-4b6e-8288-939c78842a57">
+          <CubeDimensionID>Crash</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="fe544615-fcbd-4c56-b5c5-353ea69bb74f">
+              <AttributeID>RD NO</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="7e4d5d41-9b63-48d8-bd2c-78627952c72c">
+                  <DataType>WChar</DataType>
+                  <DataSize>15</DataSize>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="6a45fff7-7035-454b-86f2-899942e43bdd">
+                    <TableID>Group_ID_28_Crash</TableID>
+                    <ColumnID>RD_NO</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+      </Dimensions>
+      <Partitions />
+    </MeasureGroup>
+  </MeasureGroups>
+  <Source dwd:design-time-name="d79db18d-1beb-4346-993e-03fae9d38acd">
+    <DataSourceViewID>Group ID 28 DB</DataSourceViewID>
+  </Source>
+</Cube>

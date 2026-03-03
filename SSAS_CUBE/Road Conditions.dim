@@ -1,0 +1,263 @@
+﻿<Dimension xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="880b53ad-a464-4c81-9f23-e0c93f8b56fe" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Road Conditions</ID>
+  <Name>Road Conditions</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+      <Value>
+        <dds xmlns="">
+          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="3" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-933" scrolltop="-2196" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="100" x="8132" y="11342" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="0" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+            <font>
+              <ddsxmlobjectstreamwrapper binary="01000000900180380100065461686f6d61" />
+            </font>
+            <mouseicon>
+              <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+            </mouseicon>
+          </diagram>
+          <layoutmanager>
+            <ddsxmlobj />
+          </layoutmanager>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Road_Conditions" left="20" top="0" logicalid="2" controlid="1" masterid="0" hint1="0" hint2="0" width="5115" height="4004" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000fb130000a40f0000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="Group_ID_28_Road_Conditions" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+        </dds>
+      </Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>-933</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>-2196</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>20</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>100</Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Source xsi:type="DataSourceViewBinding" dwd:design-time-name="fda8854e-db91-487e-a72e-98cf7bf3df97">
+    <DataSourceViewID>Group ID 28 DB</DataSourceViewID>
+  </Source>
+  <UnknownMember>Visible</UnknownMember>
+  <ErrorConfiguration dwd:design-time-name="f39a7149-020f-41ba-b33f-fb7cbbc5794b">
+    <KeyNotFound>ReportAndStop</KeyNotFound>
+    <KeyDuplicate>ReportAndStop</KeyDuplicate>
+    <NullKeyNotAllowed>ReportAndStop</NullKeyNotAllowed>
+  </ErrorConfiguration>
+  <CurrentStorageMode>Molap</CurrentStorageMode>
+  <Attributes>
+    <Attribute dwd:design-time-name="b8ec45be-b459-44b2-8f8e-c8a17e4bf4f0">
+      <ID>ROAD CONDITIONS ID</ID>
+      <Name>ROAD CONDITIONS ID</Name>
+      <Usage>Key</Usage>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="d2053a41-c941-4573-b562-5f59342660c7">
+          <DataType>Integer</DataType>
+          <NullProcessing>UnknownMember</NullProcessing>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="88eb3f02-4692-46d3-805c-3dcfa37291a1">
+            <TableID>Group_ID_28_Road_Conditions</TableID>
+            <ColumnID>ROAD_CONDITIONS_ID</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <AttributeRelationships>
+        <AttributeRelationship dwd:design-time-name="8b0b34cf-0ed7-497a-8127-33475b1aefc0">
+          <AttributeID>POSTED SPEED LIMIT</AttributeID>
+          <Name>POSTED SPEED LIMIT</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="139dabb7-c2f2-471a-9178-a5fc3ecc2276">
+          <AttributeID>TRAFFIC CONTROL DEVICE</AttributeID>
+          <Name>TRAFFIC CONTROL DEVICE</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="2fa5c154-20f3-4912-920a-2fc81d17e383">
+          <AttributeID>DEVICE CONDITIONS</AttributeID>
+          <Name>DEVICE CONDITIONS</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="f2fac06f-61f7-4d0c-adf3-e56be875d9d7">
+          <AttributeID>LIGHTING CONDITIONS</AttributeID>
+          <Name>LIGHTING CONDITIONS</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="077207d5-0503-4dc2-8dab-f138caf9be1a">
+          <AttributeID>TRAFFICWAY TYPE</AttributeID>
+          <Name>TRAFFICWAY TYPE</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="8d458542-6f5c-4857-a48a-c282e5735164">
+          <AttributeID>ALIGNMENT</AttributeID>
+          <Name>ALIGNMENT</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="20c19f87-8e44-4524-b56f-cec40b1483d4">
+          <AttributeID>ROADWAY SURFACE COND</AttributeID>
+          <Name>ROADWAY SURFACE COND</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="e6778ae1-8e28-42b3-80e1-00f5a3a17d16">
+          <AttributeID>ROAD DEFECT</AttributeID>
+          <Name>ROAD DEFECT</Name>
+        </AttributeRelationship>
+      </AttributeRelationships>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="a54d2b29-38a7-4ff4-9b7f-4cf61cbb8916">
+      <ID>POSTED SPEED LIMIT</ID>
+      <Name>POSTED SPEED LIMIT</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="eca04608-37e3-4fad-b7d8-a74781e9426b">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="9613b672-e0dc-4c95-910f-f86d2fb127f3">
+            <TableID>Group_ID_28_Road_Conditions</TableID>
+            <ColumnID>POSTED_SPEED_LIMIT</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="bbc704d2-a19c-4a34-a1ea-2556beb684af">
+      <ID>TRAFFIC CONTROL DEVICE</ID>
+      <Name>TRAFFIC CONTROL DEVICE</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="d17e6dbb-ec98-433b-9014-c956a4c91101">
+          <DataType>WChar</DataType>
+          <DataSize>50</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="7bea289a-22b5-4817-aeb5-b39c478f4f71">
+            <TableID>Group_ID_28_Road_Conditions</TableID>
+            <ColumnID>TRAFFIC_CONTROL_DEVICE</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="47ee2f2e-1870-4654-bc01-6612f11b8e77">
+      <ID>DEVICE CONDITIONS</ID>
+      <Name>DEVICE CONDITIONS</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="3a308331-5c78-4607-a2ec-a0a71d5b1664">
+          <DataType>WChar</DataType>
+          <DataSize>50</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="986ba4b8-dcda-48a6-959f-db61d467e4e9">
+            <TableID>Group_ID_28_Road_Conditions</TableID>
+            <ColumnID>DEVICE_CONDITIONS</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="bd033245-28ef-409d-ab64-f2f7191b8024">
+      <ID>LIGHTING CONDITIONS</ID>
+      <Name>LIGHTING CONDITIONS</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="aac2819e-cd90-4cf0-aefc-d0d8331a2742">
+          <DataType>WChar</DataType>
+          <DataSize>50</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="670ac0da-69e5-4a8f-8aaf-d90fa6b86077">
+            <TableID>Group_ID_28_Road_Conditions</TableID>
+            <ColumnID>LIGHTING_CONDITIONS</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="e3692325-58c0-44ca-ae21-6fc122c1528b">
+      <ID>TRAFFICWAY TYPE</ID>
+      <Name>TRAFFICWAY TYPE</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="5d671f8e-8872-4742-ab78-bc2f0ae8c98b">
+          <DataType>WChar</DataType>
+          <DataSize>50</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="2f78e92d-5130-4948-9226-61f21decb906">
+            <TableID>Group_ID_28_Road_Conditions</TableID>
+            <ColumnID>TRAFFICWAY_TYPE</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="00d78fd6-abbe-45bb-a383-f77d12967d14">
+      <ID>ALIGNMENT</ID>
+      <Name>ALIGNMENT</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="85bc22ba-9d4b-4888-a034-b186adc75af4">
+          <DataType>WChar</DataType>
+          <DataSize>50</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="20b2e7d9-35b2-4370-8c4f-5522dc568848">
+            <TableID>Group_ID_28_Road_Conditions</TableID>
+            <ColumnID>ALIGNMENT</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="df54ed67-6db8-426d-ab51-f4c846a28fd9">
+      <ID>ROADWAY SURFACE COND</ID>
+      <Name>ROADWAY SURFACE COND</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="9e18999d-d33d-44d7-884c-11d34cd4cf6d">
+          <DataType>WChar</DataType>
+          <DataSize>50</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="df6fe551-298b-4814-9846-231ea2ed7bb0">
+            <TableID>Group_ID_28_Road_Conditions</TableID>
+            <ColumnID>ROADWAY_SURFACE_COND</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="6e1d44bb-c9b4-4d0a-b60d-15b675809fa8">
+      <ID>ROAD DEFECT</ID>
+      <Name>ROAD DEFECT</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="eac5172c-e32c-482b-813e-b0b487484aa5">
+          <DataType>WChar</DataType>
+          <DataSize>50</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="794c01cc-425c-43b2-ba09-bea618fcaed4">
+            <TableID>Group_ID_28_Road_Conditions</TableID>
+            <ColumnID>ROAD_DEFECT</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+  </Attributes>
+  <ddl300:ProcessingState>Unprocessed</ddl300:ProcessingState>
+</Dimension>

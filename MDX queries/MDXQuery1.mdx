@@ -1,0 +1,5 @@
+SELECT 
+    {[Geography].[Location].Members, [Geography].[All Locations]} ON ROWS,
+    {[Date].[Crash Month].Members} ON COLUMNS
+FROM [Cubo_28]
+WHERE ([Measures].[DAMAGE]);

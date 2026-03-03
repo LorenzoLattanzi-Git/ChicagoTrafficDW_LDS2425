@@ -1,0 +1,117 @@
+﻿<DeploymentSnapshot xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0">
+  <Target>
+    <Database>LDS_PART_2</Database>
+    <Server>http://lds.di.unipi.it/olap/msmdpump.dll</Server>
+    <ConnectionString>Data Source=http://lds.di.unipi.it/olap/msmdpump.dll;Timeout=0</ConnectionString>
+  </Target>
+  <Options>
+    <TransactionalDeployment>false</TransactionalDeployment>
+    <PartitionDeployment>DeployPartitions</PartitionDeployment>
+    <RoleDeployment>DeployRolesRetainMembers</RoleDeployment>
+    <ProcessingOption>DoNotProcess</ProcessingOption>
+    <OutputScript></OutputScript>
+    <ImpactAnalysisFile></ImpactAnalysisFile>
+    <ConfigurationSettingsDeployment>Deploy</ConfigurationSettingsDeployment>
+    <OptimizationSettingsDeployment>Deploy</OptimizationSettingsDeployment>
+    <WriteBackTableCreation>UseExisting</WriteBackTableCreation>
+  </Options>
+  <Snapshot>
+    <ObjectSnapshots>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.RelationalDataSource</Type>
+        <TimeStamp>4yVJHzaVWppIjHSlEzeP7v4gGDs=29/12/2024 15:55:1829/12/2024 15:55:18</TimeStamp>
+        <ID>
+          <String>DB_28</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.DataSourceView</Type>
+        <TimeStamp>Rm22x5ZxnlGQxLFxpqeeBkUQqzg=05/01/2025 17:14:2229/12/2024 15:56:05</TimeStamp>
+        <ID>
+          <String>Group ID 28 DB</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>sh760g3R1eLgsBoBcmpOP4bfRr8=04/01/2025 15:28:3229/12/2024 16:01:27</TimeStamp>
+        <ID>
+          <String>Geography</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>byWfqF9pF1CoYvzKjuDJJZrZcko=05/01/2025 11:12:1629/12/2024 16:01:27</TimeStamp>
+        <ID>
+          <String>Date</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>2GYz4JhynxqA5fQoVn5LGliWqK0=02/01/2025 16:02:5929/12/2024 16:01:27</TimeStamp>
+        <ID>
+          <String>Injury</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>k3fOWn66N19ybCH77BX8F7EWPmg=02/01/2025 16:03:3829/12/2024 16:01:27</TimeStamp>
+        <ID>
+          <String>Crash</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>GOoQSaF656DwFERbDq+3mqZV5Tw=02/01/2025 16:03:3829/12/2024 16:01:27</TimeStamp>
+        <ID>
+          <String>Person</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>AdNO/pxBV9HV3cffP/UIfix3aOo=02/01/2025 16:03:3829/12/2024 16:01:27</TimeStamp>
+        <ID>
+          <String>Road Conditions</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>UPcBE+aLq07+YU5CMWP/iQqTfVQ=02/01/2025 16:03:3829/12/2024 16:01:27</TimeStamp>
+        <ID>
+          <String>Cause</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>OeFApRT+ZvK29ZpEKjOkvTcKXlU=02/01/2025 15:55:1329/12/2024 16:01:27</TimeStamp>
+        <ID>
+          <String>Vehicle</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>h+L0Ik+6Vr/vBhaB7Az2yg0qUrM=04/01/2025 15:28:3329/12/2024 16:01:27</TimeStamp>
+        <ID>
+          <String>Damage To User</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Cube</Type>
+        <TimeStamp>sc45AsFWZxUq7Ste9hs81vpuluk=05/01/2025 15:57:5129/12/2024 16:01:27wMXQRDXIwq/6syFKHbyh8x+Euxk=05/01/2025 15:57:5129/12/2024 16:01:27</TimeStamp>
+        <ID>
+          <String>Cubo_28</String>
+        </ID>
+      </ObjectSnapshot>
+    </ObjectSnapshots>
+    <DatabaseSnapshot>
+      <Type>Microsoft.AnalysisServices.Database</Type>
+      <TimeStamp>jP28pNls0eqlnHVgX7KEEhpfLnU=29/12/2024 15:48:2729/12/2024 15:48:27</TimeStamp>
+      <ID>
+        <String>LDS_PART_2</String>
+      </ID>
+    </DatabaseSnapshot>
+    <Granularity>Coarse</Granularity>
+  </Snapshot>
+  <AssemblyLocations />
+  <ProcessingComplete>true</ProcessingComplete>
+  <LastDeployed>2025-01-05T16:14:32.136667Z</LastDeployed>
+</DeploymentSnapshot>

@@ -1,0 +1,57 @@
+WITH
+-- Calcolo del peso per il fattore primario
+MEMBER [Measures].[Weighted_Primary_Cause] AS
+    SUM(
+        [Cause].[PRIM_CONTRIBUTORY_CAUSE].[PRIM_CONTRIBUTORY_CAUSE].MEMBERS,
+        [Measures].[DAMAGE] * 2
+    )
+ 
+-- Calcolo del peso per il fattore secondario
+MEMBER [Measures].[Weighted_Secondary_Cause] AS
+    SUM(
+        [Cause].[SEC_CONTRIBUTORY_CAUSE].[SEC_CONTRIBUTORY_CAUSE].MEMBERS,
+        [Measures].[DAMAGE]
+    )
+ 
+-- Somma pesata delle cause primarie e secondarie
+MEMBER [Measures].[Total_Weighted_Cause] AS
+    [Measures].[Weighted_Primary_Cause] + [Measures].[Weighted_Secondary_Cause]
+ 
+-- Identificazione della causa più frequente per ogni anno
+MEMBER [Measures].[Most_Frequent_Crash_Cause_Per_Year] AS
+    HEAD(
+        ORDER(
+            [Cause].[PRIM_CONTRIBUTORY_CAUSE].[PRIM_CONTRIBUTORY_CAUSE].MEMBERS,
+            [Measures].[Total_Weighted_Cause],
+            BDESC
+        ),
+        1
+    ).ITEM(0).NAME
+ 
+-- Identificazione della causa più frequente in assoluto
+MEMBER [Measures].[Overall_Most_Frequent_Crash_Cause] AS
+    HEAD(
+        ORDER(
+            [Cause].[PRIM_CONTRIBUTORY_CAUSE].[PRIM_CONTRIBUTORY_CAUSE].MEMBERS,
+            [Measures].[Total_Weighted_Cause],
+            BDESC
+        ),
+        1
+    ).ITEM(0).NAME
+ 
+-- Calcolo del danno totale per ciascuna causa
+MEMBER [Measures].[Total_Damage_Per_Cause] AS
+    SUM(
+        [Cause].[PRIM_CONTRIBUTORY_CAUSE].[PRIM_CONTRIBUTORY_CAUSE].MEMBERS,
+        [Measures].[DAMAGE]
+    )
+ 
+SELECT
+NON EMPTY
+    ([Date].[Crash Year].[Crash Year].MEMBERS) ON ROWS,
+    {
+        [Measures].[Most_Frequent_Crash_Cause_Per_Year],
+        [Measures].[Overall_Most_Frequent_Crash_Cause],
+        [Measures].[Total_Damage_Per_Cause]
+    } ON COLUMNS
+FROM [Cubo_28]

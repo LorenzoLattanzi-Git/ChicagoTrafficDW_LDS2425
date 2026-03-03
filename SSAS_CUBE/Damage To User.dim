@@ -1,0 +1,311 @@
+﻿<Dimension xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="de07fbd3-4882-4202-a117-0d7c6bb47596" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Damage To User</ID>
+  <Name>Damage To User</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+      <Value>
+        <dds xmlns="">
+          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="3" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-1329" scrolltop="-1843" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="100" x="8132" y="11342" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="0" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+            <font>
+              <ddsxmlobjectstreamwrapper binary="01000000900180380100065461686f6d61" />
+            </font>
+            <mouseicon>
+              <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+            </mouseicon>
+          </diagram>
+          <layoutmanager>
+            <ddsxmlobj />
+          </layoutmanager>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Damage_To_User" left="20" top="0" logicalid="2" controlid="1" masterid="0" hint1="0" hint2="0" width="4322" height="4710" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000e210000066120000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="Group_ID_28_Damage_To_User" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+        </dds>
+      </Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>-1329</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>-1843</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>20</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>100</Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Source xsi:type="DataSourceViewBinding" dwd:design-time-name="f3e9e332-a896-45f4-8457-e8d84bbe90c1">
+    <DataSourceViewID>Group ID 28 DB</DataSourceViewID>
+  </Source>
+  <ErrorConfiguration dwd:design-time-name="ca9e12eb-ae56-4217-b686-c5d09949c0ff">
+    <KeyNotFound>ReportAndStop</KeyNotFound>
+    <KeyDuplicate>ReportAndStop</KeyDuplicate>
+    <NullKeyNotAllowed>ReportAndStop</NullKeyNotAllowed>
+  </ErrorConfiguration>
+  <CurrentStorageMode>Molap</CurrentStorageMode>
+  <Attributes>
+    <Attribute dwd:design-time-name="32c07511-3ed5-4054-bf13-89ca183313cd">
+      <ID>FACT ID</ID>
+      <Name>FACT ID</Name>
+      <Usage>Key</Usage>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="2721c591-da47-463c-83f3-cba9ff53fa75">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="714d53fa-f736-444d-a072-1ac56183c9e4">
+            <TableID>Group_ID_28_Damage_To_User</TableID>
+            <ColumnID>FACT_ID</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <AttributeRelationships>
+        <AttributeRelationship dwd:design-time-name="59bc9423-1257-4b9a-b8c6-1b18d265cda4">
+          <AttributeID>GEOGRAPHY ID</AttributeID>
+          <Name>GEOGRAPHY ID</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="71fe4662-1a26-48f4-b213-dbdd27dff231">
+          <AttributeID>CRASH DATE</AttributeID>
+          <Name>CRASH DATE</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="ea89e5e3-910d-4cf6-806a-a159b30a9c35">
+          <AttributeID>INJURY ID</AttributeID>
+          <Name>INJURY ID</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="0dafe361-0d52-4b12-ac31-0434a8708bc9">
+          <AttributeID>RD NO</AttributeID>
+          <Name>RD NO</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="51735937-ffe3-448e-b536-20e70d5b4a27">
+          <AttributeID>PERSON ID</AttributeID>
+          <Name>PERSON ID</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="cd04454a-af42-478f-81fc-bbf47007094c">
+          <AttributeID>ROAD CONDITIONS ID</AttributeID>
+          <Name>ROAD CONDITIONS ID</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="bffb6656-1bd9-477c-9e8f-6a89e9e500db">
+          <AttributeID>CAUSE ID</AttributeID>
+          <Name>CAUSE ID</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="bd7db54f-8eed-407f-a6fb-11b2e487eb8e">
+          <AttributeID>VEHICLE ID</AttributeID>
+          <Name>VEHICLE ID</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="5418170d-1d25-4577-834f-dc71c8395006">
+          <AttributeID>DAMAGE</AttributeID>
+          <Name>DAMAGE</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="6a5fee66-c391-4580-ab40-7f3f1c267f69">
+          <AttributeID>DAMAGE CATEGORY</AttributeID>
+          <Name>DAMAGE CATEGORY</Name>
+        </AttributeRelationship>
+      </AttributeRelationships>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="9a416def-b57f-4ee8-b89f-22fbe5d56ef6">
+      <ID>GEOGRAPHY ID</ID>
+      <Name>GEOGRAPHY ID</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="f8bcd0f5-790a-4e4a-8322-07d985940e59">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="765e41bf-ed21-4c06-b60f-73f874fde7a9">
+            <TableID>Group_ID_28_Damage_To_User</TableID>
+            <ColumnID>GEOGRAPHY_ID</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="c1c8c0c2-d6da-4bb5-b103-3cb0e7bbd88a">
+      <ID>CRASH DATE</ID>
+      <Name>CRASH DATE</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="d643c63d-a163-41e3-988d-60b8ad7d71c4">
+          <DataType>Date</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="26df1f15-cd8f-4369-a286-2f22330998bb">
+            <TableID>Group_ID_28_Damage_To_User</TableID>
+            <ColumnID>CRASH_DATE</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="6a066a67-c9be-4261-a36e-08ecd7321d14">
+      <ID>INJURY ID</ID>
+      <Name>INJURY ID</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="bc3c0573-63df-48cd-9a29-51d3151a834e">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="67c1171e-8433-4641-8d03-b3df121f04e4">
+            <TableID>Group_ID_28_Damage_To_User</TableID>
+            <ColumnID>INJURY_ID</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="ace73389-a134-4c50-b326-06f04c37be65">
+      <ID>RD NO</ID>
+      <Name>RD NO</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="3d6009c5-5d2d-41c9-8f50-e5e20f25084c">
+          <DataType>WChar</DataType>
+          <DataSize>15</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="49b1dd64-375c-4684-82f3-c1bd3188db5d">
+            <TableID>Group_ID_28_Damage_To_User</TableID>
+            <ColumnID>RD_NO</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="f40eeffb-ceb7-4900-b8a2-0208aee270e4">
+      <ID>PERSON ID</ID>
+      <Name>PERSON ID</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="e12e9514-beb9-413c-b25e-dcb6cc29e797">
+          <DataType>WChar</DataType>
+          <DataSize>50</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="bbb020ab-39ff-4f0a-89d6-55222b712644">
+            <TableID>Group_ID_28_Damage_To_User</TableID>
+            <ColumnID>PERSON_ID</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="5c9218da-a611-4db8-bb91-3cea5dfcaafc">
+      <ID>ROAD CONDITIONS ID</ID>
+      <Name>ROAD CONDITIONS ID</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="bc9f1709-ff29-4add-8e2d-8d63b3899b9d">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="3f9f3980-be65-4491-b569-6d6d057d33a4">
+            <TableID>Group_ID_28_Damage_To_User</TableID>
+            <ColumnID>ROAD_CONDITIONS_ID</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="fbe46fbe-f6d7-46dc-b835-190c175d543e">
+      <ID>CAUSE ID</ID>
+      <Name>CAUSE ID</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="677f9b69-6b07-44ef-adc8-10d615773650">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="c7a1fa6c-6d1a-4a16-863a-96ccadd83bf0">
+            <TableID>Group_ID_28_Damage_To_User</TableID>
+            <ColumnID>CAUSE_ID</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="81a967df-611b-4b3a-beed-4903a484176d">
+      <ID>VEHICLE ID</ID>
+      <Name>VEHICLE ID</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="2f2babaf-9479-4c51-83f4-3f91d2e75d45">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="eed125b4-59d9-4059-85a0-645e63eac57d">
+            <TableID>Group_ID_28_Damage_To_User</TableID>
+            <ColumnID>VEHICLE_ID</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="d875231b-a4fa-43cc-a445-38bd33191395">
+      <ID>DAMAGE</ID>
+      <Name>DAMAGE</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="d83152ee-c1d8-4358-8767-badeb7e6787b">
+          <DataType>Double</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="62560eb4-421a-4b9c-bef9-adb1daf57f7f">
+            <TableID>Group_ID_28_Damage_To_User</TableID>
+            <ColumnID>DAMAGE</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="b6d2ff39-f046-4539-a78d-3be1d878caff">
+      <ID>DAMAGE CATEGORY</ID>
+      <Name>DAMAGE CATEGORY</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="5f018f1c-5265-4b93-b068-9613b1ca845f">
+          <DataType>WChar</DataType>
+          <DataSize>100</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="e81638de-e919-4a24-a585-13d27ad5a15e">
+            <TableID>Group_ID_28_Damage_To_User</TableID>
+            <ColumnID>DAMAGE_CATEGORY</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+  </Attributes>
+  <ddl300:ProcessingState>Unprocessed</ddl300:ProcessingState>
+</Dimension>

@@ -1,0 +1,295 @@
+﻿<Dimension xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="4d0b82a3-99f9-45f7-9b56-ea550452db90" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Injury</ID>
+  <Name>Injury</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+      <Value>
+        <dds xmlns="">
+          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="3" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-324" scrolltop="-2373" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="100" x="8132" y="11342" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="0" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+            <font>
+              <ddsxmlobjectstreamwrapper binary="01000000900180380100065461686f6d61" />
+            </font>
+            <mouseicon>
+              <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+            </mouseicon>
+          </diagram>
+          <layoutmanager>
+            <ddsxmlobj />
+          </layoutmanager>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Injury" left="20" top="0" logicalid="2" controlid="1" masterid="0" hint1="0" hint2="0" width="6332" height="3651" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000bc180000430e0000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="Group_ID_28_Injury" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+        </dds>
+      </Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>-324</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>-2373</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>20</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>100</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ARDiagramLayout</Name>
+      <Value>
+        <DiagramLayout ZoomPercent="100" ViewPortX="0" ViewPortY="0" xmlns="">
+          <Shapes NodeWidth="300">
+            <Shape Id="INJURY ID" Expanded="false">
+              <Attributes>
+                <Attribute Id="INJURY ID" />
+              </Attributes>
+              <Position x="20" y="20" />
+            </Shape>
+            <Shape Id="MOST SEVERE INJURY" Expanded="false">
+              <Attributes>
+                <Attribute Id="MOST SEVERE INJURY" />
+              </Attributes>
+              <Position x="400" y="20" />
+            </Shape>
+            <Shape Id="INJURIES INCAPACITATING" Expanded="false">
+              <Attributes>
+                <Attribute Id="INJURIES INCAPACITATING" />
+              </Attributes>
+              <Position x="400" y="71" />
+            </Shape>
+            <Shape Id="INJURIES FATAL" Expanded="false">
+              <Attributes>
+                <Attribute Id="INJURIES FATAL" />
+              </Attributes>
+              <Position x="400" y="122" />
+            </Shape>
+            <Shape Id="INJURIES UNKNOWN" Expanded="false">
+              <Attributes>
+                <Attribute Id="INJURIES UNKNOWN" />
+              </Attributes>
+              <Position x="400" y="173" />
+            </Shape>
+            <Shape Id="INJURIES NO INDICATION" Expanded="false">
+              <Attributes>
+                <Attribute Id="INJURIES NO INDICATION" />
+              </Attributes>
+              <Position x="400" y="224" />
+            </Shape>
+            <Shape Id="INJURIES REPORTED NOT EVIDENT" Expanded="false">
+              <Attributes>
+                <Attribute Id="INJURIES REPORTED NOT EVIDENT" />
+              </Attributes>
+              <Position x="400" y="275" />
+            </Shape>
+            <Shape Id="INJURIES NON INCAPACITATING" Expanded="false">
+              <Attributes>
+                <Attribute Id="INJURIES NON INCAPACITATING" />
+              </Attributes>
+              <Position x="400" y="326" />
+            </Shape>
+          </Shapes>
+        </DiagramLayout>
+      </Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Source xsi:type="DataSourceViewBinding" dwd:design-time-name="fdb0dcf7-6e5a-4119-9058-989d5288fcfd">
+    <DataSourceViewID>Group ID 28 DB</DataSourceViewID>
+  </Source>
+  <UnknownMember>Visible</UnknownMember>
+  <ErrorConfiguration dwd:design-time-name="c8a1f73f-21ec-4ba9-bf9e-7df526a77310">
+    <KeyNotFound>ReportAndStop</KeyNotFound>
+    <KeyDuplicate>ReportAndStop</KeyDuplicate>
+    <NullKeyNotAllowed>ReportAndStop</NullKeyNotAllowed>
+  </ErrorConfiguration>
+  <CurrentStorageMode>Molap</CurrentStorageMode>
+  <Attributes>
+    <Attribute dwd:design-time-name="fe5af436-369a-4f5b-96bb-d53d87f5fe88">
+      <ID>INJURY ID</ID>
+      <Name>INJURY ID</Name>
+      <Usage>Key</Usage>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="1a85dd65-e087-48ca-ad9f-1059d0c2db22">
+          <DataType>Integer</DataType>
+          <NullProcessing>UnknownMember</NullProcessing>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="4c59ed5e-889f-4786-bb4e-8871b64cf970">
+            <TableID>Group_ID_28_Injury</TableID>
+            <ColumnID>INJURY_ID</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <AttributeRelationships>
+        <AttributeRelationship dwd:design-time-name="023dabb4-59b7-47d7-8a6b-705c0f08210e">
+          <AttributeID>INJURIES NON INCAPACITATING</AttributeID>
+          <Name>INJURIES NON INCAPACITATING</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="f34c38f2-614d-4a9a-ba68-05da4608ec3c">
+          <AttributeID>INJURIES REPORTED NOT EVIDENT</AttributeID>
+          <Name>INJURIES REPORTED NOT EVIDENT</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="ffda7778-4170-4a07-9ccb-bc095eb77e04">
+          <AttributeID>INJURIES NO INDICATION</AttributeID>
+          <Name>INJURIES NO INDICATION</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="66f85421-119d-418f-90d2-8cad9eac7230">
+          <AttributeID>INJURIES UNKNOWN</AttributeID>
+          <Name>INJURIES UNKNOWN</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="0cbb5fbb-5c67-49bf-a646-41923995d29e">
+          <AttributeID>INJURIES FATAL</AttributeID>
+          <Name>INJURIES FATAL</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="f7874140-5758-4ac6-a240-8e4e3ab0edc9">
+          <AttributeID>INJURIES INCAPACITATING</AttributeID>
+          <Name>INJURIES INCAPACITATING</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="72bc48e1-f3c2-4685-9133-ecb7bef2b900">
+          <AttributeID>MOST SEVERE INJURY</AttributeID>
+          <Name>MOST SEVERE INJURY</Name>
+        </AttributeRelationship>
+      </AttributeRelationships>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="3a0fb78c-f62f-42a4-ad13-e640fdbe708d">
+      <ID>INJURIES NON INCAPACITATING</ID>
+      <Name>INJURIES NON INCAPACITATING</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="c3769ed0-e43b-4180-87ff-3dd8fbfd9da3">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="3fc8a698-5bf2-4a19-8cf3-7bbe13546a0c">
+            <TableID>Group_ID_28_Injury</TableID>
+            <ColumnID>INJURIES_NON_INCAPACITATING</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="3954e151-6e47-416c-98bb-632f9ff94137">
+      <ID>INJURIES REPORTED NOT EVIDENT</ID>
+      <Name>INJURIES REPORTED NOT EVIDENT</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="43879028-0a27-4839-b1e3-bbed9a859455">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="8421e013-a6a3-4a89-9d05-3fc05cf4c782">
+            <TableID>Group_ID_28_Injury</TableID>
+            <ColumnID>INJURIES_REPORTED_NOT_EVIDENT</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="ce108829-b2fb-4a3d-8b7d-c2c182839827">
+      <ID>INJURIES NO INDICATION</ID>
+      <Name>INJURIES NO INDICATION</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="46cc1bc7-2775-4462-b09d-e406f9e40c06">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="7fe75084-82bd-438b-96c9-180994723219">
+            <TableID>Group_ID_28_Injury</TableID>
+            <ColumnID>INJURIES_NO_INDICATION</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="0f483408-ac75-4b75-aad5-811034066708">
+      <ID>INJURIES UNKNOWN</ID>
+      <Name>INJURIES UNKNOWN</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="aaa1eef7-423d-472f-bdda-6142694dbc0d">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="e6a19b0b-70df-442c-9306-3f62cd28de72">
+            <TableID>Group_ID_28_Injury</TableID>
+            <ColumnID>INJURIES_UNKNOWN</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="f8e86b59-fdce-47c6-a0a7-8bc28673c69f">
+      <ID>INJURIES FATAL</ID>
+      <Name>INJURIES FATAL</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="7fd5baed-3ff1-4efe-ba78-f25cbe3f1b2d">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="0acedbc5-67c6-464d-bf6b-69c02faf35db">
+            <TableID>Group_ID_28_Injury</TableID>
+            <ColumnID>INJURIES_FATAL</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="412263b1-76f2-4a4c-8d64-0fc573494d9b">
+      <ID>INJURIES INCAPACITATING</ID>
+      <Name>INJURIES INCAPACITATING</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="6b06a9dd-8a12-4c69-be2b-9ef303414380">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="266ccd38-f29c-4326-8c01-5f957d6ae876">
+            <TableID>Group_ID_28_Injury</TableID>
+            <ColumnID>INJURIES_INCAPACITATING</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="799d8e8f-05ce-4771-86ca-7329d8a469d3">
+      <ID>MOST SEVERE INJURY</ID>
+      <Name>MOST SEVERE INJURY</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="953b7449-3600-4557-bc9f-46ad798c8029">
+          <DataType>WChar</DataType>
+          <DataSize>50</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="148faa21-a2d7-44f6-b384-b7a16cf742e9">
+            <TableID>Group_ID_28_Injury</TableID>
+            <ColumnID>MOST_SEVERE_INJURY</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+  </Attributes>
+  <ddl300:ProcessingState>Unprocessed</ddl300:ProcessingState>
+</Dimension>

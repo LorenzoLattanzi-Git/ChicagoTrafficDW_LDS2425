@@ -1,0 +1,223 @@
+﻿<Dimension xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="9f1bf6bc-641d-46e0-b19f-c1aa66195180" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Crash</ID>
+  <Name>Crash</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+      <Value>
+        <dds xmlns="">
+          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="3" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-985" scrolltop="-2319" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="100" x="8132" y="11342" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="0" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+            <font>
+              <ddsxmlobjectstreamwrapper binary="01000000900180380100065461686f6d61" />
+            </font>
+            <mouseicon>
+              <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+            </mouseicon>
+          </diagram>
+          <layoutmanager>
+            <ddsxmlobj />
+          </layoutmanager>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Crash" left="20" top="0" logicalid="2" controlid="1" masterid="0" hint1="0" hint2="0" width="4551" height="3298" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000c7110000e20c0000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="Group_ID_28_Crash" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+        </dds>
+      </Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>-985</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>-2319</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>20</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>100</Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Source xsi:type="DataSourceViewBinding" dwd:design-time-name="cb24c96a-0109-4e85-8d30-721495d2d078">
+    <DataSourceViewID>Group ID 28 DB</DataSourceViewID>
+  </Source>
+  <UnknownMember>Visible</UnknownMember>
+  <ErrorConfiguration dwd:design-time-name="90971aaf-a612-4024-84aa-ccfbf32c8b44">
+    <KeyNotFound>ReportAndStop</KeyNotFound>
+    <KeyDuplicate>ReportAndStop</KeyDuplicate>
+    <NullKeyNotAllowed>ReportAndStop</NullKeyNotAllowed>
+  </ErrorConfiguration>
+  <CurrentStorageMode>Molap</CurrentStorageMode>
+  <Attributes>
+    <Attribute dwd:design-time-name="ba86a934-9867-405b-9992-7d656c69ff26">
+      <ID>RD NO</ID>
+      <Name>RD NO</Name>
+      <Usage>Key</Usage>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="818e979a-dd43-45f1-96d5-5af9909804aa">
+          <DataType>WChar</DataType>
+          <DataSize>15</DataSize>
+          <NullProcessing>UnknownMember</NullProcessing>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="4dd9ad7e-8a5a-491a-b084-c6c1619ce0c4">
+            <TableID>Group_ID_28_Crash</TableID>
+            <ColumnID>RD_NO</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <AttributeRelationships>
+        <AttributeRelationship dwd:design-time-name="425c16bb-7786-422b-a437-5225bc3f014e">
+          <AttributeID>REPORT TYPE</AttributeID>
+          <Name>REPORT TYPE</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="f5219b9a-3da2-44c8-83e2-aecdc0fc3c60">
+          <AttributeID>FIRST CRASH TYPE</AttributeID>
+          <Name>FIRST CRASH TYPE</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="d67b14a5-e6c8-4de2-93e4-1ba264d04e26">
+          <AttributeID>CRASH TYPE</AttributeID>
+          <Name>CRASH TYPE</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="06f3f804-8be7-4bd2-98ca-99e5c6f95cdb">
+          <AttributeID>NUM UNITS</AttributeID>
+          <Name>NUM UNITS</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="eb409fb9-d54c-4e3c-a6f7-c0e918309817">
+          <AttributeID>DATE POLICE NOTIFIED</AttributeID>
+          <Name>DATE POLICE NOTIFIED</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="b28e54a4-8abd-4df3-9b13-ee5b1dcbe15d">
+          <AttributeID>WEATHER CONDITIONS</AttributeID>
+          <Name>WEATHER CONDITIONS</Name>
+        </AttributeRelationship>
+      </AttributeRelationships>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="11257e66-fa8a-42d5-9757-4ba0525636ac">
+      <ID>REPORT TYPE</ID>
+      <Name>REPORT TYPE</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="f50a1009-1f24-430f-b62d-27d324c14be7">
+          <DataType>WChar</DataType>
+          <DataSize>100</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="7e015ddd-4d20-458e-acc3-b96366dbb47a">
+            <TableID>Group_ID_28_Crash</TableID>
+            <ColumnID>REPORT_TYPE</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="7d786f83-34e8-47d9-b3e8-33d59dd2fa0f">
+      <ID>FIRST CRASH TYPE</ID>
+      <Name>FIRST CRASH TYPE</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="46ed4ea6-eeb3-4bef-8daa-fff2a2c15961">
+          <DataType>WChar</DataType>
+          <DataSize>100</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="62826269-0d25-44ca-a732-325148817f50">
+            <TableID>Group_ID_28_Crash</TableID>
+            <ColumnID>FIRST_CRASH_TYPE</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="6be5bd96-964b-4cf2-b3d8-b37d3baed9f3">
+      <ID>CRASH TYPE</ID>
+      <Name>CRASH TYPE</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="e9baf350-c5b5-4ac3-ae9d-537cf7200edc">
+          <DataType>WChar</DataType>
+          <DataSize>100</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="04df6777-aafd-4a6a-8324-f9299e7f9990">
+            <TableID>Group_ID_28_Crash</TableID>
+            <ColumnID>CRASH_TYPE</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="0855d661-ba7a-455a-b5ce-77c626b1cc24">
+      <ID>NUM UNITS</ID>
+      <Name>NUM UNITS</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="e940a1b1-0a6a-4d94-a7f6-ca582a69d3b2">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="92b158e4-cbda-4561-b11d-a5bf593b7e78">
+            <TableID>Group_ID_28_Crash</TableID>
+            <ColumnID>NUM_UNITS</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="bf2ffc8d-5970-4aad-b066-e26cf066c463">
+      <ID>DATE POLICE NOTIFIED</ID>
+      <Name>DATE POLICE NOTIFIED</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="dcb99bd8-7aa0-4471-ab71-9da07ae5ad0f">
+          <DataType>Date</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="998bba0e-4e10-47c8-b1dc-2631aa9dc22b">
+            <TableID>Group_ID_28_Crash</TableID>
+            <ColumnID>DATE_POLICE_NOTIFIED</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="a8901fa6-cef3-4c74-8b6d-d8c009ad9386">
+      <ID>WEATHER CONDITIONS</ID>
+      <Name>WEATHER CONDITIONS</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="3b77ebab-d5f8-4a73-9170-8533305ef5ec">
+          <DataType>WChar</DataType>
+          <DataSize>100</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="8de3160e-4426-42a9-b57e-fb4fd1dd63e3">
+            <TableID>Group_ID_28_Crash</TableID>
+            <ColumnID>WEATHER_CONDITIONS</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+  </Attributes>
+  <ddl300:ProcessingState>Unprocessed</ddl300:ProcessingState>
+</Dimension>

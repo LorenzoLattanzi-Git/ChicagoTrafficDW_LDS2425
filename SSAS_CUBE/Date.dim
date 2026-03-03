@@ -1,0 +1,354 @@
+﻿<Dimension xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="4f161e23-9e52-4a06-bfa4-55ae4b4e281c" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Date</ID>
+  <Name>Date</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+      <Value>
+        <dds xmlns="">
+          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="3" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-1850" scrolltop="-4198" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="100" x="8132" y="10107" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="0" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+            <font>
+              <ddsxmlobjectstreamwrapper binary="01000000900180380100065461686f6d61" />
+            </font>
+            <mouseicon>
+              <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+            </mouseicon>
+          </diagram>
+          <layoutmanager>
+            <ddsxmlobj />
+          </layoutmanager>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Date" left="20" top="0" logicalid="2" controlid="1" masterid="0" hint1="0" hint2="0" width="4392" height="2946" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e000028110000820b0000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="Group_ID_28_Date" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+        </dds>
+      </Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>-1850</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>-4198</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>20</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>100</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ARDiagramLayout</Name>
+      <Value>
+        <DiagramLayout ZoomPercent="100" ViewPortX="0" ViewPortY="0" xmlns="">
+          <Shapes NodeWidth="208">
+            <Shape Id="CRASH DATE" Expanded="false">
+              <Attributes>
+                <Attribute Id="CRASH DATE" />
+              </Attributes>
+              <Position x="20" y="20" />
+            </Shape>
+            <Shape Id="CRASH YEAR" Expanded="false">
+              <Attributes>
+                <Attribute Id="CRASH YEAR" />
+              </Attributes>
+              <Position x="285" y="20" />
+            </Shape>
+            <Shape Id="CRASH QUARTER" Expanded="false">
+              <Attributes>
+                <Attribute Id="CRASH QUARTER" />
+              </Attributes>
+              <Position x="550" y="20" />
+            </Shape>
+            <Shape Id="CRASH MONTH" Expanded="false">
+              <Attributes>
+                <Attribute Id="CRASH MONTH" />
+              </Attributes>
+              <Position x="285" y="71" />
+            </Shape>
+            <Shape Id="CRASH DAY OF WEEK" Expanded="false">
+              <Attributes>
+                <Attribute Id="CRASH DAY OF WEEK" />
+              </Attributes>
+              <Position x="285" y="122" />
+            </Shape>
+            <Shape Id="CRASH HOUR" Expanded="false">
+              <Attributes>
+                <Attribute Id="CRASH HOUR" />
+              </Attributes>
+              <Position x="285" y="173" />
+            </Shape>
+          </Shapes>
+        </DiagramLayout>
+      </Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Source xsi:type="DataSourceViewBinding" dwd:design-time-name="b3bbec08-3f75-4e40-b34b-fa436a6fd10c">
+    <DataSourceViewID>Group ID 28 DB</DataSourceViewID>
+  </Source>
+  <UnknownMember>Visible</UnknownMember>
+  <ErrorConfiguration dwd:design-time-name="bbc8125b-3d76-4653-9dc5-03a0b15f2aa0">
+    <KeyNotFound>ReportAndStop</KeyNotFound>
+    <KeyDuplicate>ReportAndStop</KeyDuplicate>
+    <NullKeyNotAllowed>ReportAndStop</NullKeyNotAllowed>
+  </ErrorConfiguration>
+  <CurrentStorageMode>Molap</CurrentStorageMode>
+  <Attributes>
+    <Attribute dwd:design-time-name="4acca521-01b9-4ea2-b31c-6d753e33c6ab">
+      <ID>CRASH DATE</ID>
+      <Name>CRASH DATE</Name>
+      <Usage>Key</Usage>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="020ed5d3-ffd3-4379-a643-9ef57f534191">
+          <DataType>Date</DataType>
+          <NullProcessing>UnknownMember</NullProcessing>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="caac1fe2-e510-4618-8eee-c39cfa0d1b35">
+            <TableID>Group_ID_28_Date</TableID>
+            <ColumnID>CRASH_DATE</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <AttributeRelationships>
+        <AttributeRelationship dwd:design-time-name="200b45eb-f91e-4f48-bdeb-4a1d1009136a">
+          <AttributeID>CRASH HOUR</AttributeID>
+          <Name>CRASH HOUR</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="df9bb9e4-a5a3-48d3-ab92-6d3d74610b81">
+          <AttributeID>CRASH DAY OF WEEK</AttributeID>
+          <Name>CRASH DAY OF WEEK</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="f237fea2-384a-4fc8-ac8d-d63881f48a6a">
+          <AttributeID>CRASH MONTH</AttributeID>
+          <Name>CRASH MONTH</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="8f1cfaac-0c63-415a-96b5-7f960d67a7ed">
+          <AttributeID>CRASH YEAR</AttributeID>
+          <Name>CRASH YEAR</Name>
+        </AttributeRelationship>
+      </AttributeRelationships>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="46b26418-11b2-4813-b710-0b979d02d313">
+      <ID>CRASH HOUR</ID>
+      <Name>CRASH HOUR</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="9d6785b4-e4ec-4aef-8cf3-82ab7c514283">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="5c35a38e-78e3-40fc-958b-6a2f31efa039">
+            <TableID>Group_ID_28_Date</TableID>
+            <ColumnID>CRASH_HOUR</ColumnID>
+          </Source>
+        </KeyColumn>
+        <KeyColumn dwd:design-time-name="2fb2ab51-e2f1-40dd-9172-8ae385df7e80">
+          <DataType>Date</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="f93851cb-a695-45c2-8ffe-38a557aead26">
+            <TableID>Group_ID_28_Date</TableID>
+            <ColumnID>CRASH_DATE</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <NameColumn dwd:design-time-name="e3c3dc79-94e2-41d0-ac5c-fffe19fea092">
+        <DataType>WChar</DataType>
+        <Source xsi:type="ColumnBinding" dwd:design-time-name="d2cde7c1-1444-4844-a5a9-d1c6062c9c4a">
+          <TableID>Group_ID_28_Date</TableID>
+          <ColumnID>CRASH_HOUR</ColumnID>
+        </Source>
+      </NameColumn>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="1a0385f2-b936-40e8-99d7-0866df8e09ed">
+      <ID>CRASH DAY OF WEEK</ID>
+      <Name>CRASH DAY OF WEEK</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="4e093038-6bd9-4a11-a160-fc3e707562df">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="17457990-239f-4130-b341-8cbd4f40726d">
+            <TableID>Group_ID_28_Date</TableID>
+            <ColumnID>CRASH_DAY_OF_WEEK</ColumnID>
+          </Source>
+        </KeyColumn>
+        <KeyColumn dwd:design-time-name="edc444d4-7e16-46e9-9d20-e9ec8abb1bfb">
+          <DataType>Date</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="abc9e1c7-ec4a-4b6d-9c79-38f6925cbdb5">
+            <TableID>Group_ID_28_Date</TableID>
+            <ColumnID>CRASH_DATE</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <NameColumn dwd:design-time-name="8744db0a-3476-421e-affb-2b6f7caee583">
+        <DataType>WChar</DataType>
+        <Source xsi:type="ColumnBinding" dwd:design-time-name="533426a8-e48f-496f-845d-6e76a048290c">
+          <TableID>Group_ID_28_Date</TableID>
+          <ColumnID>CRASH_DAY_OF_WEEK</ColumnID>
+        </Source>
+      </NameColumn>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="b1237c2e-d527-45aa-9a31-064b55062d76">
+      <ID>CRASH MONTH</ID>
+      <Name>CRASH MONTH</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="98440ed5-a890-4614-b917-b358ecbb2762">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="85c637c8-c5d9-4921-8dd7-ae887ef0c363">
+            <TableID>Group_ID_28_Date</TableID>
+            <ColumnID>CRASH_MONTH</ColumnID>
+          </Source>
+        </KeyColumn>
+        <KeyColumn dwd:design-time-name="357eb0b6-a8a6-42f8-8073-07e2efebeaa0">
+          <DataType>Date</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="5cc5af66-0c4b-4f78-81b2-3101b5be1da2">
+            <TableID>Group_ID_28_Date</TableID>
+            <ColumnID>CRASH_DATE</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <NameColumn dwd:design-time-name="933cd03d-d562-4947-b39a-01c5ce1531e6">
+        <DataType>WChar</DataType>
+        <Source xsi:type="ColumnBinding" dwd:design-time-name="45b13d71-1eec-4123-8a41-9bcf72db0c2f">
+          <TableID>Group_ID_28_Date</TableID>
+          <ColumnID>CRASH_MONTH</ColumnID>
+        </Source>
+      </NameColumn>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="9eee78dd-1703-419d-a737-a70b89f29e1f">
+      <ID>CRASH QUARTER</ID>
+      <Name>CRASH QUARTER</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="895d6e45-dbc0-4ff5-9c57-a05a6f704a02">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="6ef76ce0-78a4-49d7-bc10-d0e186b27152">
+            <TableID>Group_ID_28_Date</TableID>
+            <ColumnID>CRASH_QUARTER</ColumnID>
+          </Source>
+        </KeyColumn>
+        <KeyColumn dwd:design-time-name="29ffe077-9e97-48bd-bc7e-ecddfb5096c5">
+          <DataType>Date</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="046bb5e5-bf57-4e8e-b3dc-b4edcb9cf834">
+            <TableID>Group_ID_28_Date</TableID>
+            <ColumnID>CRASH_DATE</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <NameColumn dwd:design-time-name="696e6188-6c59-404b-b237-1a2014a3d2fa">
+        <DataType>WChar</DataType>
+        <Source xsi:type="ColumnBinding" dwd:design-time-name="8660ae0b-fcfa-4826-9fdf-d8d9f2b8cb60">
+          <TableID>Group_ID_28_Date</TableID>
+          <ColumnID>CRASH_QUARTER</ColumnID>
+        </Source>
+      </NameColumn>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="08b1af0b-55a5-4050-940a-9a206da67139">
+      <ID>CRASH YEAR</ID>
+      <Name>CRASH YEAR</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="123d1cd0-b792-44c3-afe0-42bead138011">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="7d5c5f82-bd2a-4a50-9d5a-995492b32542">
+            <TableID>Group_ID_28_Date</TableID>
+            <ColumnID>CRASH_YEAR</ColumnID>
+          </Source>
+        </KeyColumn>
+        <KeyColumn dwd:design-time-name="ff82b471-f2e3-4cea-a9f4-9108457f7ff3">
+          <DataType>Date</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="bf35dcb9-e416-4761-b211-7439e0d9ba6d">
+            <TableID>Group_ID_28_Date</TableID>
+            <ColumnID>CRASH_DATE</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <NameColumn dwd:design-time-name="20b51399-231b-4b36-85bd-e1627dd45200">
+        <DataType>WChar</DataType>
+        <Source xsi:type="ColumnBinding" dwd:design-time-name="baa000c0-f965-4672-b026-c5393bd9d736">
+          <TableID>Group_ID_28_Date</TableID>
+          <ColumnID>CRASH_YEAR</ColumnID>
+        </Source>
+      </NameColumn>
+      <AttributeRelationships>
+        <AttributeRelationship dwd:design-time-name="63e6c392-d23e-4c06-810c-092a3a0de59c">
+          <AttributeID>CRASH QUARTER</AttributeID>
+          <Name>CRASH QUARTER</Name>
+        </AttributeRelationship>
+      </AttributeRelationships>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+  </Attributes>
+  <Hierarchies>
+    <Hierarchy dwd:design-time-name="c9661e7f-7050-454b-81af-79e9fed2669d">
+      <ID>Gerarchia</ID>
+      <Name>Gerarchia</Name>
+      <Levels>
+        <Level dwd:design-time-name="b3a5eb28-50d4-4b6f-9e40-06ea4fb32190">
+          <ID>CRASH YEAR</ID>
+          <Name>CRASH YEAR</Name>
+          <SourceAttributeID>CRASH YEAR</SourceAttributeID>
+        </Level>
+        <Level dwd:design-time-name="7204eb7d-1fe1-4bf6-bcbb-896336902383">
+          <ID>CRASH QUARTER</ID>
+          <Name>CRASH QUARTER</Name>
+          <SourceAttributeID>CRASH QUARTER</SourceAttributeID>
+        </Level>
+        <Level dwd:design-time-name="67337caf-d0a3-45af-b6f6-db81265dfa63">
+          <ID>CRASH MONTH</ID>
+          <Name>CRASH MONTH</Name>
+          <SourceAttributeID>CRASH MONTH</SourceAttributeID>
+        </Level>
+        <Level dwd:design-time-name="cda75fbb-614f-472f-9dcc-2f83fd04bc97">
+          <ID>CRASH DAY OF WEEK</ID>
+          <Name>CRASH DAY OF WEEK</Name>
+          <SourceAttributeID>CRASH DAY OF WEEK</SourceAttributeID>
+        </Level>
+        <Level dwd:design-time-name="fed4d525-ca8b-472d-9500-f9eb3f4e7543">
+          <ID>CRASH HOUR</ID>
+          <Name>CRASH HOUR</Name>
+          <SourceAttributeID>CRASH HOUR</SourceAttributeID>
+        </Level>
+        <Level dwd:design-time-name="abbc089b-2ad2-4324-ab34-0fdc659b25db">
+          <ID>CRASH DATE</ID>
+          <Name>CRASH DATE</Name>
+          <SourceAttributeID>CRASH DATE</SourceAttributeID>
+        </Level>
+      </Levels>
+    </Hierarchy>
+  </Hierarchies>
+  <ddl300:ProcessingState>Unprocessed</ddl300:ProcessingState>
+</Dimension>
