@@ -104,80 +104,81 @@ The main tasks were:
 ## Part 1 – Data Preparation & Data Warehouse
 
 ### 1.1 Data Understanding
-- Analisi delle strutture dei dataset e delle relazioni tra `Crashes`, `People` e `Vehicles`.  
-- Identificazione dei **campi comuni**: `RD NO` e `CRASH DATE`.  
-- Sintesi delle colonne e analisi di valori unici e intervalli.  
-- Valutazione dell’integrazione con dati esterni e geocodifica con H3.
+- Analysis of the dataset structures and relationships between `Crashes`, `People`, and `Vehicles`.  
+- Identification of **common fields**: `RD NO` and `CRASH DATE`.  
+- Summary of columns and analysis of unique values and ranges.  
+- Evaluation of integration with external data and geocoding using H3.
 
-### 1.2 Assignment 1 – Analisi e Pre-elaborazione dei Dati
-- Caricamento dei CSV e identificazione dei campi comuni e pairwise.  
-- Analisi dei valori unici nelle colonne più significative.
+### 1.2 Assignment 1 – Data Analysis and Preprocessing
+- Loading the CSV files and identifying common and pairwise fields.  
+- Analysis of unique values in the most relevant columns.
 
-### 1.3 Assignment 2 – Gestione Missing Values e Integrazione
-- Individuazione delle colonne con valori mancanti:  
+### 1.3 Assignment 2 – Missing Values Handling and Integration
+- Identification of columns with missing values:  
   - **Crashes:** LATITUDE, LONGITUDE, LOCATION, REPORT TYPE, STREET NAME.  
   - **People:** SEX, AGE, VEHICLE ID, CITY, STATE, INJURY CLASSIFICATION.  
   - **Vehicles:** MAKE, MODEL, LIC PLATE STATE, VEHICLE YEAR, VEHICLE DEFECT.  
-- Strategie adottate:
-  - Geocodifica con Geopy per LATITUDE, LONGITUDE e LOCATION.  
-  - Valori numerici per MOST SEVERE INJURY.  
-  - Etichette standard per valori sconosciuti (`U`, `XX`).  
-  - Integrazione dati esterni per Crashes.
+- Strategies adopted:  
+  - Geocoding with Geopy for LATITUDE, LONGITUDE, and LOCATION.  
+  - Numeric encoding for MOST SEVERE INJURY.  
+  - Standard labels for unknown values (`U`, `XX`).  
+  - Integration of external data for Crashes.
 
-### 1.4 Assignment 3 – Creazione del Data Warehouse
+### 1.4 Assignment 3 – Data Warehouse Creation
 - **Database:** Group ID 28 DB (SQL Server)  
-- **Schema:** Snowflake, fact table `DamageToUser`, dimensioni: `Crash`, `Cause`, `Date`, `Geography`, `Injury`, `Person`, `Road Conditions`, `Vehicle`.  
-- Scelte progettuali:
-  - Attributi testuali `varchar(50–100)`  
-  - Attributi temporali `date`
+- **Schema:** Snowflake, fact table `DamageToUser`, dimensions: `Crash`, `Cause`, `Date`, `Geography`, `Injury`, `Person`, `Road Conditions`, `Vehicle`.  
+- Design choices:  
+  - Text attributes as `varchar(50–100)`  
+  - Temporal attributes as `date`
 
-### 1.5 Assignment 4 – Preparazione e Trasformazione dei Dati
-- Correzione tipi di dato (float → int)  
-- Standardizzazione date e orari  
-- Normalizzazione tabelle e creazione di ID progressivi  
-- Creazione della fact table `DamageToUser`  
-- Rimozione campi non necessari (es. RD NO da alcune dimensioni)
+### 1.5 Assignment 4 – Data Preparation and Transformation
+- Data type corrections (float → int)  
+- Standardization of dates and timestamps  
+- Table normalization and creation of sequential IDs  
+- Creation of the fact table `DamageToUser`  
+- Removal of unnecessary fields (e.g., RD NO from some dimensions)
 
-### 1.6 Assignment 5 – Caricamento Dati nel Data Warehouse
-- Definizione tipi di dato: `varchar(100)`, `int`, `datetime`  
-- Caricamento a batch: inizialmente 10.000 righe → ridotto a 5.000 per stabilità
+### 1.6 Assignment 5 – Loading Data into the Data Warehouse
+- Data type definitions: `varchar(100)`, `int`, `datetime`  
+- Batch loading: initially 10,000 rows → reduced to 5,000 for stability
 
 ### 1.7 Assignment 6 – Data Uploading
-- Duplicazione tabelle con suffisso `_SSIS` e caricamento 10% dati  
-- Gestione chiavi primarie e vincoli esterni  
-- Script Python con pyodbc per automazione e gestione errori
+- Duplication of tables with `_SSIS` suffix and loading 10% of data  
+- Management of primary keys and foreign key constraints  
+- Python script using pyodbc for automation and error handling
 
-### 1.8 Analisi dati tramite SSIS
-- Assignment 6c: danno totale per incidente per anno  
-- Assignment 7c: identificazione beats pericolosi  
-- Assignment 8c: prim contributory cause per beat, ordinamento per percentuale di danno  
-- Assignment 9c: analisi veicoli e lesioni gravi/fatal, conteggio per vehicle type e year  
+### 1.8 Data Analysis with SSIS
+- Assignment 6c: total damage per incident per year  
+- Assignment 7c: identification of dangerous beats  
+- Assignment 8c: primary contributory cause per beat, ordered by damage percentage  
+- Assignment 9c: analysis of vehicles and severe/fatal injuries, counting by vehicle type and year  
 
 ---
 
 ## Part 2 – OLAP Cube & Analysis
 
-### 2.1 Cubo OLAP – Cubo28
+### 2.1 OLAP Cube – Cubo28
 - Fact table: `DamageToUser`  
-- Dimensioni: `Crash`, `Cause`, `Date`, `Geography`, `Injury`, `Person`, `Road Conditions`, `Vehicle`  
-- Gerarchie:  
+- Dimensions: `Crash`, `Cause`, `Date`, `Geography`, `Injury`, `Person`, `Road Conditions`, `Vehicle`  
+- Hierarchies:  
   - **Multilevel:** Date (CrashYear, CrashQuarter), Geography (City, Beat)  
-  - **Flat:** Altre dimensioni  
-- Calcoli aggiuntivi: `CrashQuarter`, `CrashYear`
+  - **Flat:** Other dimensions  
+- Additional calculations: `CrashQuarter`, `CrashYear`
 
 ### 2.2 MDX Queries
-- **Assignment 2:** Danno totale per mese e location  
-- **Assignment 3:** Danno per persona per incidente e media annuale  
-- **Assignment 4:** Incremento/decremento % del danno rispetto all’anno precedente  
-- **Assignment 7:** Beats con danno superiore alla media annuale  
-- **Assignment 8:** Causa più frequente per anno, con pesi su prim e sec contributory cause  
+- **Assignment 2:** Total damage per month and location  
+- **Assignment 3:** Damage per person per incident and yearly average  
+- **Assignment 4:** Year-over-year % increase/decrease in damage  
+- **Assignment 7:** Beats with above-average annual damage  
+- **Assignment 8:** Most frequent cause per year, with weights on primary and secondary contributory causes  
 
 ### 2.3 Power BI Dashboards
-- **Assignment 9:** Distribuzione geografica del costo dei danni per categoria veicoli (bubble map + bar plot)  
-- **Assignment 10:** Danno totale per tipo di incidente e strada (bar plot + tabella)  
-- **Assignment 11:** Persone coinvolte e tipo di lesioni (tabelle + pie chart)
----
+- **Assignment 9:** Geographical distribution of total damage by vehicle category (bubble map + bar plot)  
+- **Assignment 10:** Total damage by crash type and street (bar plot + table)  
+- **Assignment 11:** People involved and type of injuries (tables + pie chart)
 
+  ---
+  
 ## References
 - [City of Chicago Data Portal](https://data.cityofchicago.org/)  
 - [Traffic Crashes Dataset on Kaggle](https://www.kaggle.com/datasets/isadoraamorim/trafficcrasheschicago)  
